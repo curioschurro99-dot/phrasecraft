@@ -34,20 +34,14 @@ interface SearchResult {
 
 export default function App() {
   const [view, setView] = useState<View>("categories");
-  const [selectedCategoryId, setSelectedCategoryId] = useState<string | null>(
-    null,
-  );
-  const [selectedSubcategoryId, setSelectedSubcategoryId] =
-    useState<string | null>(null);
+  const [selectedCategoryId, setSelectedCategoryId] = useState<string | null>(null);
+  const [selectedSubcategoryId, setSelectedSubcategoryId] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [speakingId, setSpeakingId] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
   const [searchResults, setSearchResults] = useState<SearchResult[]>([]);
-  const [favorites, setFavorites] = useLocalStorage<Favorite[]>(
-    "phrasecraft-favorites",
-    [],
-  );
+  const [favorites, setFavorites] = useLocalStorage<Favorite[]>("phrasecraft-favorites", []);
   const [customPhrases, setCustomPhrases] = useLocalStorage<CustomPhrase[]>(
     "phrasecraft-custom",
     [],
@@ -71,12 +65,8 @@ export default function App() {
     setLoading(false);
   }, []);
 
-  const selectedCategory = categoriesData.find(
-    (c) => c.id === selectedCategoryId,
-  );
-  const selectedSubcategory = subcategoriesData.find(
-    (s) => s.id === selectedSubcategoryId,
-  );
+  const selectedCategory = categoriesData.find((c) => c.id === selectedCategoryId);
+  const selectedSubcategory = subcategoriesData.find((s) => s.id === selectedSubcategoryId);
 
   const subcategoriesForCategory = subcategoriesData
     .filter((s) => s.category_id === selectedCategoryId)
@@ -88,8 +78,7 @@ export default function App() {
       customPhrases
         .filter(
           (cp) =>
-            cp.subcategory_id === selectedSubcategoryId &&
-            cp.category_id === selectedCategoryId,
+            cp.subcategory_id === selectedSubcategoryId && cp.category_id === selectedCategoryId,
         )
         .map(
           (cp) =>
@@ -104,9 +93,7 @@ export default function App() {
     );
 
   const customPhrasesForSubcategory = customPhrases.filter(
-    (cp) =>
-      cp.subcategory_id === selectedSubcategoryId &&
-      cp.category_id === selectedCategoryId,
+    (cp) => cp.subcategory_id === selectedSubcategoryId && cp.category_id === selectedCategoryId,
   );
 
   useEffect(() => {
@@ -118,9 +105,7 @@ export default function App() {
     const results: SearchResult[] = [];
 
     for (const phrase of phrasesData) {
-      const sub = subcategoriesData.find(
-        (s) => s.id === phrase.subcategory_id,
-      );
+      const sub = subcategoriesData.find((s) => s.id === phrase.subcategory_id);
       const cat = categoriesData.find((c) => c.id === sub?.category_id);
       if (!sub || !cat) continue;
       const match =
@@ -161,32 +146,26 @@ export default function App() {
     setSearchResults(results);
   }, [searchQuery, customPhrases]);
 
-  const handleCopy = useCallback(
-    async (text: string, id: string) => {
-      await navigator.clipboard.writeText(text);
-      setCopiedId(id);
-      setTimeout(() => setCopiedId(null), 2000);
-    },
-    [],
-  );
+  const handleCopy = useCallback(async (text: string, id: string) => {
+    await navigator.clipboard.writeText(text);
+    setCopiedId(id);
+    setTimeout(() => setCopiedId(null), 2000);
+  }, []);
 
-  const handleSpeak = useCallback(
-    (text: string, id: string) => {
-      if (window.speechSynthesis.speaking) {
-        window.speechSynthesis.cancel();
-        setSpeakingId(null);
-        return;
-      }
-      const utterance = new SpeechSynthesisUtterance(text);
-      utterance.lang = "en-GB";
-      utterance.rate = 0.9;
-      utterance.onstart = () => setSpeakingId(id);
-      utterance.onend = () => setSpeakingId(null);
-      utterance.onerror = () => setSpeakingId(null);
-      window.speechSynthesis.speak(utterance);
-    },
-    [],
-  );
+  const handleSpeak = useCallback((text: string, id: string) => {
+    if (window.speechSynthesis.speaking) {
+      window.speechSynthesis.cancel();
+      setSpeakingId(null);
+      return;
+    }
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = "en-GB";
+    utterance.rate = 0.9;
+    utterance.onstart = () => setSpeakingId(id);
+    utterance.onend = () => setSpeakingId(null);
+    utterance.onerror = () => setSpeakingId(null);
+    window.speechSynthesis.speak(utterance);
+  }, []);
 
   const handleDictSpeak = useCallback((word: string) => {
     if (window.speechSynthesis.speaking) {
@@ -223,29 +202,26 @@ export default function App() {
     [setFavorites],
   );
 
-  const isFav = useCallback(
-    (id: string) => favorites.some((f) => f.id === id),
-    [favorites],
-  );
+  const isFav = useCallback((id: string) => favorites.some((f) => f.id === id), [favorites]);
 
-  const handleOpenDict = useCallback(
-    async (word: string) => {
-      const clean = word.trim().toLowerCase().replace(/[.,!?;:"]$/g, "");
-      if (!clean || clean.length < 2) return;
-      setDictWord(clean);
+  const handleOpenDict = useCallback(async (word: string) => {
+    const clean = word
+      .trim()
+      .toLowerCase()
+      .replace(/[.,!?;:"]$/g, "");
+    if (!clean || clean.length < 2) return;
+    setDictWord(clean);
+    setDictResult(null);
+    setDictLoading(true);
+    try {
+      const data = await lookupWord(clean);
+      setDictResult(data[0] ?? null);
+    } catch {
       setDictResult(null);
-      setDictLoading(true);
-      try {
-        const data = await lookupWord(clean);
-        setDictResult(data[0] ?? null);
-      } catch {
-        setDictResult(null);
-      } finally {
-        setDictLoading(false);
-      }
-    },
-    [],
-  );
+    } finally {
+      setDictLoading(false);
+    }
+  }, []);
 
   const renderWords = useCallback(
     (text: string, key: string) =>
@@ -348,9 +324,7 @@ export default function App() {
           ) : (
             <div className="flex items-center gap-2">
               <Bookmark size={22} strokeWidth={2} className="text-[#2C3E50]" />
-              <h1 className="text-lg font-semibold text-[#1D1D1F] tracking-tight">
-                PhraseCraft
-              </h1>
+              <h1 className="text-lg font-semibold text-[#1D1D1F] tracking-tight">PhraseCraft</h1>
             </div>
           )}
           <span className="text-xs text-[#86868B] font-medium">
@@ -396,9 +370,7 @@ export default function App() {
             <div className="space-y-3">
               {categoriesData.map((cat) => {
                 const Icon = getIcon(cat.icon);
-                const count = subcategoriesData.filter(
-                  (s) => s.category_id === cat.id,
-                ).length;
+                const count = subcategoriesData.filter((s) => s.category_id === cat.id).length;
                 return (
                   <button
                     key={cat.id}
@@ -407,19 +379,11 @@ export default function App() {
                   >
                     <div className="flex items-center gap-3">
                       <div className="w-10 h-10 rounded-lg bg-[#F5F5F7] flex items-center justify-center">
-                        <Icon
-                          size={20}
-                          className="text-[#2C3E50]"
-                          strokeWidth={1.8}
-                        />
+                        <Icon size={20} className="text-[#2C3E50]" strokeWidth={1.8} />
                       </div>
                       <div className="text-left">
-                        <div className="text-sm font-semibold text-[#1D1D1F]">
-                          {cat.name}
-                        </div>
-                        <div className="text-xs text-[#86868B]">
-                          {count} subcategories
-                        </div>
+                        <div className="text-sm font-semibold text-[#1D1D1F]">{cat.name}</div>
+                        <div className="text-xs text-[#86868B]">{count} subcategories</div>
                       </div>
                     </div>
                     <ChevronRight size={18} className="text-[#86868B]" />
@@ -435,9 +399,7 @@ export default function App() {
             speakingId={speakingId}
             onCopy={handleCopy}
             onSpeak={handleSpeak}
-            onRemove={(id) =>
-              setFavorites((prev) => prev.filter((f) => f.id !== id))
-            }
+            onRemove={(id) => setFavorites((prev) => prev.filter((f) => f.id !== id))}
           />
         ) : (
           <SearchView
@@ -538,9 +500,7 @@ function NavBtn({
     <button
       onClick={onClick}
       className={`flex flex-col items-center gap-1 px-4 py-1.5 rounded-xl transition-all ${
-        active
-          ? "text-[#2C3E50]"
-          : "text-[#86868B] hover:text-[#1D1D1F]"
+        active ? "text-[#2C3E50]" : "text-[#86868B] hover:text-[#1D1D1F]"
       }`}
     >
       <Icon size={22} strokeWidth={active ? 2.2 : 1.8} />
@@ -566,17 +526,13 @@ function SubcategoryListView({
         <h2 className="text-sm font-semibold text-[#86868B] uppercase tracking-wider">
           {categoryName}
         </h2>
-        <span className="text-xs text-[#86868B]">
-          {subcategories.length} subcategories
-        </span>
+        <span className="text-xs text-[#86868B]">{subcategories.length} subcategories</span>
       </div>
       {subcategories.map((sub) => {
         const phraseCount =
           phrasesData.filter((p) => p.subcategory_id === sub.id).length +
           customPhrases.filter(
-            (cp) =>
-              cp.subcategory_id === sub.id &&
-              cp.category_id === sub.category_id,
+            (cp) => cp.subcategory_id === sub.id && cp.category_id === sub.category_id,
           ).length;
         return (
           <button
@@ -589,12 +545,8 @@ function SubcategoryListView({
                 <ChevronRight size={18} className="text-[#86868B]" />
               </div>
               <div className="text-left">
-                <div className="text-sm font-semibold text-[#1D1D1F]">
-                  {sub.name}
-                </div>
-                <div className="text-xs text-[#86868B]">
-                  {phraseCount} phrases
-                </div>
+                <div className="text-sm font-semibold text-[#1D1D1F]">{sub.name}</div>
+                <div className="text-xs text-[#86868B]">{phraseCount} phrases</div>
               </div>
             </div>
             <ChevronRight size={18} className="text-[#86868B]" />
@@ -638,9 +590,7 @@ function PhraseListView({
         <h2 className="text-sm font-semibold text-[#86868B] uppercase tracking-wider">
           {subcategoryName}
         </h2>
-        <span className="text-xs text-[#86868B]">
-          {phrases.length} phrases
-        </span>
+        <span className="text-xs text-[#86868B]">{phrases.length} phrases</span>
       </div>
       {phrases.map((phrase) => {
         const isCustom = customPhrases.some((cp) => cp.id === phrase.id);
@@ -653,9 +603,7 @@ function PhraseListView({
               {renderWords(phrase.text, phrase.id)}
             </div>
             {phrase.context && (
-              <div className="mt-2 text-xs text-[#86868B] italic">
-                {phrase.context}
-              </div>
+              <div className="mt-2 text-xs text-[#86868B] italic">{phrase.context}</div>
             )}
             <div className="mt-3 flex items-center gap-1">
               <button
@@ -672,9 +620,7 @@ function PhraseListView({
               <button
                 onClick={() => onSpeak(phrase.text, phrase.id)}
                 className={`p-1.5 rounded-lg hover:bg-[#F5F5F7] transition-colors ${
-                  speakingId === phrase.id
-                    ? "text-[#2C3E50]"
-                    : "text-[#86868B]"
+                  speakingId === phrase.id ? "text-[#2C3E50]" : "text-[#86868B]"
                 }`}
                 title="Read aloud"
               >
@@ -697,10 +643,7 @@ function PhraseListView({
                 }`}
                 title="Favorite"
               >
-                <Heart
-                  size={16}
-                  fill={isFav(phrase.id) ? "currentColor" : "none"}
-                />
+                <Heart size={16} fill={isFav(phrase.id) ? "currentColor" : "none"} />
               </button>
             </div>
           </div>
@@ -731,36 +674,19 @@ function FavoritesView({
         <h2 className="text-sm font-semibold text-[#86868B] uppercase tracking-wider">
           Your Favorites
         </h2>
-        <span className="text-xs text-[#86868B]">
-          {favorites.length} saved
-        </span>
+        <span className="text-xs text-[#86868B]">{favorites.length} saved</span>
       </div>
       {favorites.length === 0 ? (
         <div className="flex flex-col items-center justify-center h-64 text-center">
-          <Heart
-            size={40}
-            className="text-[#E8E8ED] mb-3"
-            strokeWidth={1.5}
-          />
+          <Heart size={40} className="text-[#E8E8ED] mb-3" strokeWidth={1.5} />
           <p className="text-sm text-[#86868B]">No favorites yet.</p>
-          <p className="text-xs text-[#86868B] mt-1">
-            Heart a phrase to save it here.
-          </p>
+          <p className="text-xs text-[#86868B] mt-1">Heart a phrase to save it here.</p>
         </div>
       ) : (
         favorites.map((fav) => (
-          <div
-            key={fav.id}
-            className="bg-white rounded-xl border border-[#E8E8ED] p-4 shadow-sm"
-          >
-            <div className="text-sm leading-relaxed text-[#1D1D1F] font-normal">
-              {fav.text}
-            </div>
-            {fav.context && (
-              <div className="mt-2 text-xs text-[#86868B] italic">
-                {fav.context}
-              </div>
-            )}
+          <div key={fav.id} className="bg-white rounded-xl border border-[#E8E8ED] p-4 shadow-sm">
+            <div className="text-sm leading-relaxed text-[#1D1D1F] font-normal">{fav.text}</div>
+            {fav.context && <div className="mt-2 text-xs text-[#86868B] italic">{fav.context}</div>}
             <div className="mt-3 flex items-center gap-2">
               <span className="text-[10px] font-medium text-[#86868B] bg-[#F5F5F7] px-2 py-1 rounded-full">
                 {fav.category_name} / {fav.subcategory_name}
@@ -779,9 +705,7 @@ function FavoritesView({
               <button
                 onClick={() => onSpeak(fav.text, fav.id)}
                 className={`p-1.5 rounded-lg hover:bg-[#F5F5F7] transition-colors ${
-                  speakingId === fav.id
-                    ? "text-[#2C3E50]"
-                    : "text-[#86868B]"
+                  speakingId === fav.id ? "text-[#2C3E50]" : "text-[#86868B]"
                 }`}
               >
                 <Volume2 size={16} />
@@ -826,10 +750,7 @@ function SearchView({
   return (
     <div className="space-y-3">
       <div className="relative">
-        <Search
-          size={16}
-          className="absolute left-3 top-1/2 -translate-y-1/2 text-[#86868B]"
-        />
+        <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-[#86868B]" />
         <input
           type="text"
           placeholder="Search phrases, contexts, or categories..."
@@ -860,9 +781,7 @@ function SearchView({
                 {renderWords(phrase.text, phrase.id)}
               </div>
               {phrase.context && (
-                <div className="mt-2 text-xs text-[#86868B] italic">
-                  {phrase.context}
-                </div>
+                <div className="mt-2 text-xs text-[#86868B] italic">{phrase.context}</div>
               )}
               <div className="mt-3 flex items-center gap-2">
                 <span className="text-[10px] font-medium text-[#86868B] bg-[#F5F5F7] px-2 py-1 rounded-full">
@@ -882,25 +801,18 @@ function SearchView({
                 <button
                   onClick={() => onSpeak(phrase.text, phrase.id)}
                   className={`p-1.5 rounded-lg hover:bg-[#F5F5F7] transition-colors ${
-                    speakingId === phrase.id
-                      ? "text-[#2C3E50]"
-                      : "text-[#86868B]"
+                    speakingId === phrase.id ? "text-[#2C3E50]" : "text-[#86868B]"
                   }`}
                 >
                   <Volume2 size={16} />
                 </button>
                 <button
-                  onClick={() =>
-                    onToggleFav(phrase, subcategory_name, category_name)
-                  }
+                  onClick={() => onToggleFav(phrase, subcategory_name, category_name)}
                   className={`p-1.5 rounded-lg hover:bg-[#F5F5F7] transition-colors ${
                     isFav(phrase.id) ? "text-red-500" : "text-[#86868B]"
                   }`}
                 >
-                  <Heart
-                    size={16}
-                    fill={isFav(phrase.id) ? "currentColor" : "none"}
-                  />
+                  <Heart size={16} fill={isFav(phrase.id) ? "currentColor" : "none"} />
                 </button>
               </div>
             </div>
@@ -931,9 +843,7 @@ function AddPhraseModal({
   onClose: () => void;
 }) {
   const filteredSubs = form.category
-    ? subcategories
-        .filter((s) => s.category_id === form.category)
-        .sort((a, b) => a.order - b.order)
+    ? subcategories.filter((s) => s.category_id === form.category).sort((a, b) => a.order - b.order)
     : [];
 
   return (
@@ -946,9 +856,7 @@ function AddPhraseModal({
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between mb-4">
-          <h3 className="text-lg font-semibold text-[#1D1D1F]">
-            Add Custom Phrase
-          </h3>
+          <h3 className="text-lg font-semibold text-[#1D1D1F]">Add Custom Phrase</h3>
           <button
             onClick={onClose}
             className="p-1 rounded-lg hover:bg-[#F5F5F7] text-[#86868B] transition-colors"
@@ -958,9 +866,7 @@ function AddPhraseModal({
         </div>
         <div className="space-y-3">
           <div>
-            <label className="text-xs font-medium text-[#86868B] mb-1 block">
-              Category
-            </label>
+            <label className="text-xs font-medium text-[#86868B] mb-1 block">Category</label>
             <select
               value={form.category}
               onChange={(e) => {
@@ -980,14 +886,10 @@ function AddPhraseModal({
                 </option>
               ))}
             </select>
-            {errors.category && (
-              <p className="text-xs text-red-500 mt-1">{errors.category}</p>
-            )}
+            {errors.category && <p className="text-xs text-red-500 mt-1">{errors.category}</p>}
           </div>
           <div>
-            <label className="text-xs font-medium text-[#86868B] mb-1 block">
-              Subcategory
-            </label>
+            <label className="text-xs font-medium text-[#86868B] mb-1 block">Subcategory</label>
             <select
               value={form.subcategory}
               onChange={(e) => {
@@ -1005,15 +907,11 @@ function AddPhraseModal({
               ))}
             </select>
             {errors.subcategory && (
-              <p className="text-xs text-red-500 mt-1">
-                {errors.subcategory}
-              </p>
+              <p className="text-xs text-red-500 mt-1">{errors.subcategory}</p>
             )}
           </div>
           <div>
-            <label className="text-xs font-medium text-[#86868B] mb-1 block">
-              Phrase
-            </label>
+            <label className="text-xs font-medium text-[#86868B] mb-1 block">Phrase</label>
             <textarea
               value={form.text}
               onChange={(e) => {
@@ -1024,14 +922,10 @@ function AddPhraseModal({
               rows={3}
               className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl px-3 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#2C3E50] transition-colors resize-none"
             />
-            {errors.text && (
-              <p className="text-xs text-red-500 mt-1">{errors.text}</p>
-            )}
+            {errors.text && <p className="text-xs text-red-500 mt-1">{errors.text}</p>}
           </div>
           <div>
-            <label className="text-xs font-medium text-[#86868B] mb-1 block">
-              Context Example
-            </label>
+            <label className="text-xs font-medium text-[#86868B] mb-1 block">Context Example</label>
             <textarea
               value={form.context}
               onChange={(e) => {
@@ -1042,9 +936,7 @@ function AddPhraseModal({
               rows={2}
               className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl px-3 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#2C3E50] transition-colors resize-none"
             />
-            {errors.context && (
-              <p className="text-xs text-red-500 mt-1">{errors.context}</p>
-            )}
+            {errors.context && <p className="text-xs text-red-500 mt-1">{errors.context}</p>}
           </div>
           <button
             onClick={onSave}
@@ -1084,9 +976,7 @@ function DictionaryModal({
       >
         <div className="flex items-center justify-between mb-3">
           <div className="flex items-center gap-2">
-            <h3 className="text-lg font-semibold text-[#1D1D1F] capitalize">
-              {word}
-            </h3>
+            <h3 className="text-lg font-semibold text-[#1D1D1F] capitalize">{word}</h3>
             <button
               onClick={() => onSpeak(word)}
               className={`p-1 rounded-lg hover:bg-[#F5F5F7] transition-colors ${
@@ -1110,9 +1000,7 @@ function DictionaryModal({
         ) : result ? (
           <div className="space-y-4">
             {result.phonetic && (
-              <p className="text-xs text-[#86868B] font-mono">
-                /{result.phonetic}/
-              </p>
+              <p className="text-xs text-[#86868B] font-mono">/{result.phonetic}/</p>
             )}
             {result.meanings.map((m, i) => (
               <div key={i}>

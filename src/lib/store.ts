@@ -31,7 +31,9 @@ function load<T>(key: string, fallback: T): T {
 function save<T>(key: string, value: T) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
-  } catch {}
+  } catch {
+    void 0;
+  }
 }
 
 export function useLocalStorage<T>(key: string, initial: T) {

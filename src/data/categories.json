@@ -1,58 +1,58 @@
 [
-    {
-        "id":  "ac249e7d-cdd4-4d1a-b2dd-5410a602d111",
-        "name":  "Weather",
-        "icon":  "Cloud",
-        "order":  1,
-        "created_at":  "2026-06-30T09:00:11.238651+00:00"
-    },
-    {
-        "id":  "6f5ed217-da39-4a32-a071-58dc5173dc7c",
-        "name":  "Settings/Scenery",
-        "icon":  "Trees",
-        "order":  2,
-        "created_at":  "2026-06-30T09:00:11.238651+00:00"
-    },
-    {
-        "id":  "9fccb66a-876f-4a31-9eff-2cacc798242d",
-        "name":  "Emotions",
-        "icon":  "Heart",
-        "order":  3,
-        "created_at":  "2026-06-30T09:00:11.238651+00:00"
-    },
-    {
-        "id":  "cd8ddfec-2e92-4270-9252-65d8da25eff8",
-        "name":  "Character Actions",
-        "icon":  "User",
-        "order":  4,
-        "created_at":  "2026-06-30T09:00:11.238651+00:00"
-    },
-    {
-        "id":  "b8255f07-ef90-4d81-98a9-19a0b861cce1",
-        "name":  "Sound/Smell/Taste",
-        "icon":  "Volume2",
-        "order":  5,
-        "created_at":  "2026-06-30T09:34:32.515314+00:00"
-    },
-    {
-        "id":  "aecab790-0487-4d4c-b302-4244d27b12ab",
-        "name":  "Endings \u0026 Resolutions",
-        "icon":  "BookOpen",
-        "order":  6,
-        "created_at":  "2026-06-30T09:34:32.515314+00:00"
-    },
-    {
-        "id":  "5ebeb049-2c5b-4985-9416-494b4f5c8521",
-        "name":  "Sizes \u0026 Scale",
-        "icon":  "Sparkles",
-        "order":  7,
-        "created_at":  "2026-06-30T09:34:32.515314+00:00"
-    },
-    {
-        "id":  "e9ff7ba2-d2e6-4571-9415-1ecd2bd06e46",
-        "name":  "Texture \u0026 Touch",
-        "icon":  "Activity",
-        "order":  8,
-        "created_at":  "2026-06-30T09:34:32.515314+00:00"
-    }
+  {
+    "id": "ac249e7d-cdd4-4d1a-b2dd-5410a602d111",
+    "name": "Weather",
+    "icon": "Cloud",
+    "order": 1,
+    "created_at": "2026-06-30T09:00:11.238651+00:00"
+  },
+  {
+    "id": "6f5ed217-da39-4a32-a071-58dc5173dc7c",
+    "name": "Settings/Scenery",
+    "icon": "Trees",
+    "order": 2,
+    "created_at": "2026-06-30T09:00:11.238651+00:00"
+  },
+  {
+    "id": "9fccb66a-876f-4a31-9eff-2cacc798242d",
+    "name": "Emotions",
+    "icon": "Heart",
+    "order": 3,
+    "created_at": "2026-06-30T09:00:11.238651+00:00"
+  },
+  {
+    "id": "cd8ddfec-2e92-4270-9252-65d8da25eff8",
+    "name": "Character Actions",
+    "icon": "User",
+    "order": 4,
+    "created_at": "2026-06-30T09:00:11.238651+00:00"
+  },
+  {
+    "id": "b8255f07-ef90-4d81-98a9-19a0b861cce1",
+    "name": "Sound/Smell/Taste",
+    "icon": "Volume2",
+    "order": 5,
+    "created_at": "2026-06-30T09:34:32.515314+00:00"
+  },
+  {
+    "id": "aecab790-0487-4d4c-b302-4244d27b12ab",
+    "name": "Endings \u0026 Resolutions",
+    "icon": "BookOpen",
+    "order": 6,
+    "created_at": "2026-06-30T09:34:32.515314+00:00"
+  },
+  {
+    "id": "5ebeb049-2c5b-4985-9416-494b4f5c8521",
+    "name": "Sizes \u0026 Scale",
+    "icon": "Sparkles",
+    "order": 7,
+    "created_at": "2026-06-30T09:34:32.515314+00:00"
+  },
+  {
+    "id": "e9ff7ba2-d2e6-4571-9415-1ecd2bd06e46",
+    "name": "Texture \u0026 Touch",
+    "icon": "Activity",
+    "order": 8,
+    "created_at": "2026-06-30T09:34:32.515314+00:00"
+  }
 ]

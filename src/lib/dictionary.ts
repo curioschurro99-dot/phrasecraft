@@ -13,7 +13,10 @@ export interface DictionaryResult {
 }
 
 export async function lookupWord(word: string): Promise<DictionaryResult[]> {
-  const clean = word.trim().toLowerCase().replace(/[.,!?;:"]$/g, "");
+  const clean = word
+    .trim()
+    .toLowerCase()
+    .replace(/[.,!?;:"]$/g, "");
   if (!clean || clean.length < 2) throw new Error("Word too short");
   const res = await fetch(`${API}/${encodeURIComponent(clean)}`);
   if (!res.ok) throw new Error("Not found");
