@@ -16,7 +16,7 @@
   {
     "id": "1e98d70c-192f-4d6f-a64a-252bd3bfd2ca",
     "subcategory_id": "9dd0b8a8-c0be-4c05-a66a-d2f51407c08e",
-    "text": "The house was quiet, but not empty � the silence was full of the memories made within its walls.",
+    "text": "The house was quiet, but not empty — the silence was full of the memories made within its walls.",
     "context": "Returning home after a long trip.",
     "created_at": "2026-06-30T09:00:11.238651+00:00"
   },
@@ -821,7 +821,7 @@
   {
     "id": "8520dba1-eb99-497d-a393-b443aedec7e0",
     "subcategory_id": "c7a06671-43d9-4279-82eb-94e5a1986fb5",
-    "text": "The detail caught his eye like a spark in the dark � small, but impossible to ignore once seen.",
+    "text": "The detail caught his eye like a spark in the dark — small, but impossible to ignore once seen.",
     "context": "The clue on the desk that solved the mystery.",
     "created_at": "2026-06-30T09:01:26.875033+00:00"
   },
@@ -926,7 +926,7 @@
   {
     "id": "4f26d81c-c924-4659-b6ed-a544a82e1bcc",
     "subcategory_id": "c7a06671-43d9-4279-82eb-94e5a1986fb5",
-    "text": "She noticed the small things � the frayed edge of a sleeve, the nervous tap of a foot, the silence before a lie.",
+    "text": "She noticed the small things — the frayed edge of a sleeve, the nervous tap of a foot, the silence before a lie.",
     "context": "The conversation that revealed more than words.",
     "created_at": "2026-06-30T09:01:26.875033+00:00"
   },
@@ -1017,7 +1017,7 @@
   {
     "id": "27ad7600-81ee-45d4-a92a-386a1788a190",
     "subcategory_id": "40ab8a46-ac2d-45c0-a55a-18554583e2f8",
-    "text": "Kindness, they learned, was not a weakness � it was a strength that could move mountains when wielded with sincerity.",
+    "text": "Kindness, they learned, was not a weakness — it was a strength that could move mountains when wielded with sincerity.",
     "context": "The resolution where compassion triumphs over cruelty.",
     "created_at": "2026-06-30T09:34:32.515314+00:00"
   },
@@ -1241,8 +1241,8 @@
   {
     "id": "7732ca64-b0a3-4dd7-a27e-6bf7b7293750",
     "subcategory_id": "eaf95010-b66a-4a62-8f93-6b31852d012e",
-    "text": "The caf� was a pocket of warmth, barely ten tables squeezed together, each one close enough to share a secret.",
-    "context": "The hidden caf� down the narrow lane that only locals knew.",
+    "text": "The café was a pocket of warmth, barely ten tables squeezed together, each one close enough to share a secret.",
+    "context": "The hidden café down the narrow lane that only locals knew.",
     "created_at": "2026-06-30T09:34:32.515314+00:00"
   },
   {
@@ -1514,7 +1514,7 @@
   {
     "id": "627f3ebf-e12d-41f3-a2dc-94737a339920",
     "subcategory_id": "5ef0133e-dc1f-41d5-b834-3fcdd903c66c",
-    "text": "The door stood ajar, and beyond it lay a path that could lead anywhere � the choice was theirs alone.",
+    "text": "The door stood ajar, and beyond it lay a path that could lead anywhere — the choice was theirs alone.",
     "context": "The final scene where the protagonist decides their own fate.",
     "created_at": "2026-06-30T09:35:50.930485+00:00"
   },
@@ -1542,7 +1542,7 @@
   {
     "id": "24238a4c-7bb5-4e85-a41e-dd07a8b1c80a",
     "subcategory_id": "5ef0133e-dc1f-41d5-b834-3fcdd903c66c",
-    "text": "They looked at each other, and in that look was a question neither was ready to answer � at least, not yet.",
+    "text": "They looked at each other, and in that look was a question neither was ready to answer — at least, not yet.",
     "context": "The unresolved tension between two characters at the close.",
     "created_at": "2026-06-30T09:35:50.930485+00:00"
   },
@@ -1654,7 +1654,7 @@
   {
     "id": "7249a5ea-4000-4a3c-8114-ae3e839617a8",
     "subcategory_id": "0d80a410-d5b3-420a-a3e6-6ee07766607d",
-    "text": "The door closed behind them, but not on their story � only on the chapter that had been too hard to read.",
+    "text": "The door closed behind them, but not on their story — only on the chapter that had been too hard to read.",
     "context": "The graduation day that marked a new beginning.",
     "created_at": "2026-06-30T09:35:50.930485+00:00"
   },
@@ -1738,7 +1738,7 @@
   {
     "id": "c52badc6-5da0-45b4-aa18-9083dc412263",
     "subcategory_id": "0d80a410-d5b3-420a-a3e6-6ee07766607d",
-    "text": "It was not the ending they had planned, but it was better � richer, warmer, and more theirs than anything imagined.",
+    "text": "It was not the ending they had planned, but it was better — richer, warmer, and more theirs than anything imagined.",
     "context": "The unexpected turn that led to a better outcome.",
     "created_at": "2026-06-30T09:35:50.930485+00:00"
   },
@@ -1752,7 +1752,7 @@
   {
     "id": "b4a7eba5-178d-4d8f-9f19-8acaf59bd39c",
     "subcategory_id": "0d80a410-d5b3-420a-a3e6-6ee07766607d",
-    "text": "They did not need a grand celebration � the smile shared between them was celebration enough.",
+    "text": "They did not need a grand celebration — the smile shared between them was celebration enough.",
     "context": "The simple moment of understanding that solved everything.",
     "created_at": "2026-06-30T09:35:50.930485+00:00"
   },
@@ -1788,7 +1788,7 @@
     "id": "96b3ff77-dcec-4b1c-bc4b-d7629c79ac89",
     "subcategory_id": "03b6324b-28c1-470a-93f4-e39aa092ad04",
     "text": "Coffee brewed in the corner, its rich, dark fragrance filling the room with a sense of comfort.",
-    "context": "The quiet morning in the caf� before the crowd arrived.",
+    "context": "The quiet morning in the café before the crowd arrived.",
     "created_at": "2026-06-30T09:35:50.930485+00:00"
   },
   {
@@ -2151,7 +2151,7 @@
   {
     "id": "e56fc160-29ce-4997-93c5-9bea7879e673",
     "subcategory_id": "62104673-ed6e-40af-a32b-c9609c7308d3",
-    "text": "She sat beside him in silence, and the silence was not empty � it was full of years of shared jokes, shared meals, and shared understanding.",
+    "text": "She sat beside him in silence, and the silence was not empty — it was full of years of shared jokes, shared meals, and shared understanding.",
     "context": "The quiet bench where best friends sat after the argument was forgiven.",
     "created_at": "2026-06-30T09:48:08.668348+00:00"
   },
@@ -2389,7 +2389,7 @@
   {
     "id": "6f2229b9-dab2-461d-a268-16ec3571b8a7",
     "subcategory_id": "8edf2191-f916-4937-903b-ec3814f91f94",
-    "text": "Footsteps drummed against the overhead bridge in a fast, anxious rhythm � someone was running for a train they could already hear arriving below.",
+    "text": "Footsteps drummed against the overhead bridge in a fast, anxious rhythm — someone was running for a train they could already hear arriving below.",
     "context": "The desperate sprint through the interchange at Dhoby Ghaut.",
     "created_at": "2026-07-01T01:54:01.716483+00:00"
   },
@@ -2739,7 +2739,7 @@
   {
     "id": "024e6ad2-c935-499f-922b-073310445a69",
     "subcategory_id": "60fe8ea4-7a4d-448d-a830-31ca419642ac",
-    "text": "The roller coaster crested the top of the track and for one suspended second, the entire world was visible � the sea, the skyline, the tiny figures far below.",
+    "text": "The roller coaster crested the top of the track and for one suspended second, the entire world was visible — the sea, the skyline, the tiny figures far below.",
     "context": "The top of the ride at Universal Studios Singapore, the instant before the drop.",
     "created_at": "2026-07-01T01:54:01.716483+00:00"
   },
@@ -2802,7 +2802,7 @@
   {
     "id": "dd957750-82ee-470a-8496-373511b2c724",
     "subcategory_id": "174e3992-e09b-4035-a5ed-33a4c6bdd7fc",
-    "text": "The forest was never truly silent � it buzzed and chirped and dripped with a constant, living noise that was impossible to separate into individual sounds.",
+    "text": "The forest was never truly silent — it buzzed and chirped and dripped with a constant, living noise that was impossible to separate into individual sounds.",
     "context": "The pause on the jungle path when the group stopped talking and just listened.",
     "created_at": "2026-07-01T01:54:01.716483+00:00"
   },
@@ -2830,7 +2830,7 @@
   {
     "id": "970614a8-da96-43bf-a56e-d8999c97b2ff",
     "subcategory_id": "174e3992-e09b-4035-a5ed-33a4c6bdd7fc",
-    "text": "Something moved in the undergrowth nearby � a rustle, a snap of twig � and everyone on the path froze and held their breath in unison.",
+    "text": "Something moved in the undergrowth nearby — a rustle, a snap of twig — and everyone on the path froze and held their breath in unison.",
     "context": "The unexpected sound during the night walk at the adventure camp.",
     "created_at": "2026-07-01T01:54:01.716483+00:00"
   },
@@ -2886,7 +2886,7 @@
   {
     "id": "21aa237a-8852-4bf2-9c4e-8cb0747198b4",
     "subcategory_id": "9e130203-f567-4de6-88d0-7e50f1f817e3",
-    "text": "Water filled every surface � the roads, the drains, the low-lying fields � and the whole landscape glittered like a mirror left carelessly in the sun.",
+    "text": "Water filled every surface — the roads, the drains, the low-lying fields — and the whole landscape glittered like a mirror left carelessly in the sun.",
     "context": "The view from the upper deck of the bus during the heavy afternoon monsoon.",
     "created_at": "2026-07-01T01:54:01.716483+00:00"
   },
@@ -2935,7 +2935,7 @@
   {
     "id": "5b4966f0-8b67-4e8b-b3b0-6ff1ca7ed697",
     "subcategory_id": "5b1f5931-1327-4846-aafb-5f88936f3b20",
-    "text": "The smell of the market was layered � ginger and coriander and raw fish and garlic � each one distinct and yet somehow inseparable from the whole.",
+    "text": "The smell of the market was layered — ginger and coriander and raw fish and garlic — each one distinct and yet somehow inseparable from the whole.",
     "context": "The sensory assault of entering the Tekka Centre wet market for the first time.",
     "created_at": "2026-07-01T01:54:01.716483+00:00"
   },
@@ -3005,7 +3005,7 @@
   {
     "id": "e6e7f6e1-6169-451c-9052-607643980195",
     "subcategory_id": "13f13364-6c92-4207-a78b-b928b557551a",
-    "text": "The communal standpipe stood in the centre of the clearing, and around it the morning gathered � women filling pails, children splashing, the day beginning the same way it always had.",
+    "text": "The communal standpipe stood in the centre of the clearing, and around it the morning gathered — women filling pails, children splashing, the day beginning the same way it always had.",
     "context": "The morning routine at the kampong standpipe before running water came to every house.",
     "created_at": "2026-07-01T01:54:01.716483+00:00"
   },
@@ -3054,7 +3054,7 @@
   {
     "id": "a4d7949b-fcd4-46e8-bac1-515c54ee1190",
     "subcategory_id": "5b08ba81-c6a3-477c-aa5a-15e76038985d",
-    "text": "The smell of the coffeeshop was its own language � kaya toast and black coffee and something older and more permanent that lived in the walls.",
+    "text": "The smell of the coffeeshop was its own language — kaya toast and black coffee and something older and more permanent that lived in the walls.",
     "context": "The Tuesday morning breakfast at the old Killiney Road kopitiam.",
     "created_at": "2026-07-01T01:54:01.716483+00:00"
   },
@@ -3117,7 +3117,7 @@
   {
     "id": "cb485c05-3d06-4945-ad29-a25c259b926e",
     "subcategory_id": "7440b51b-3ac7-4ecd-a0e6-726b19f76f56",
-    "text": "The dragon coiled along the ridge of the roof, its scales glazed in green and gold, its expression � fierce, protective � unchanged for over a century.",
+    "text": "The dragon coiled along the ridge of the roof, its scales glazed in green and gold, its expression — fierce, protective — unchanged for over a century.",
     "context": "The ornate roofline of a Chinese temple at Race Course Road.",
     "created_at": "2026-07-01T01:54:01.716483+00:00"
   },
@@ -3159,7 +3159,7 @@
   {
     "id": "fb39e16c-d858-4375-a751-cd536150b103",
     "subcategory_id": "1b1f604b-85b6-4b23-8b1d-bc6e4aa18dc6",
-    "text": "The echo of footsteps in the empty church was different from any other echo � fuller, softer, as if the space itself had been shaped to hold sound with care.",
+    "text": "The echo of footsteps in the empty church was different from any other echo — fuller, softer, as if the space itself had been shaped to hold sound with care.",
     "context": "The solo visit to the historic church before the morning service began.",
     "created_at": "2026-07-01T01:54:01.716483+00:00"
   },
@@ -3201,7 +3201,7 @@
   {
     "id": "f3f38243-2518-49e8-8faa-2427976e9dc8",
     "subcategory_id": "1d0ca0a8-758c-4623-9083-1a967534f368",
-    "text": "At the entrance, a row of shoes stretched along the stone step � sandals, sneakers, dress shoes � all of them left behind at the threshold.",
+    "text": "At the entrance, a row of shoes stretched along the stone step — sandals, sneakers, dress shoes — all of them left behind at the threshold.",
     "context": "The entrance to the mosque on a Friday, shoes lined up in patient rows outside.",
     "created_at": "2026-07-01T01:54:01.716483+00:00"
   },
@@ -3348,7 +3348,7 @@
   {
     "id": "1a63f507-1a25-4ead-ae12-460e0bd2369e",
     "subcategory_id": "57623182-0470-43f5-881a-6695a6a6d2c5",
-    "text": "Firecrackers � or the memory of them � seemed to linger in every retelling of the old New Years, the ones before the ban, when the new year announced itself with smoke and noise.",
+    "text": "Firecrackers — or the memory of them — seemed to linger in every retelling of the old New Years, the ones before the ban, when the new year announced itself with smoke and noise.",
     "context": "The grandfather\u0027s story of Chinese New Year before 1972, when firecrackers were still legal in Singapore.",
     "created_at": "2026-07-01T01:54:01.716483+00:00"
   },
@@ -3474,7 +3474,7 @@
   {
     "id": "a1574834-a043-497b-a9ca-c8ea7a792ec3",
     "subcategory_id": "7463af25-3980-479d-8879-89217fcda534",
-    "text": "Fury was tiring in a way that surprised her � not energising, as she had always imagined, but exhausting, like holding something very heavy for a very long time.",
+    "text": "Fury was tiring in a way that surprised her — not energising, as she had always imagined, but exhausting, like holding something very heavy for a very long time.",
     "context": "The afternoon after the argument, sitting on the floor of her room, completely drained.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3488,7 +3488,7 @@
   {
     "id": "d91ca56c-da40-4bf9-96ae-31775fd1efdd",
     "subcategory_id": "7463af25-3980-479d-8879-89217fcda534",
-    "text": "The chair legs scraped against the floor as he pushed back from the table � not violently, but with a force that said everything his voice was not allowed to say.",
+    "text": "The chair legs scraped against the floor as he pushed back from the table — not violently, but with a force that said everything his voice was not allowed to say.",
     "context": "The family dinner where a decision had been made about him without him.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3502,28 +3502,28 @@
   {
     "id": "5e7195d8-2fb5-4a96-b86d-02f0df8cd886",
     "subcategory_id": "1c28bbed-b3c8-47b3-a4c0-5d21b0c0bbc7",
-    "text": "The waiting was worse than whatever was coming � a fact she knew intellectually but could not use to stop the waiting from being exactly as terrible as it was.",
+    "text": "The waiting was worse than whatever was coming — a fact she knew intellectually but could not use to stop the waiting from being exactly as terrible as it was.",
     "context": "The forty minutes in the corridor outside the principal\u0027s office.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "c522b4da-f635-40f6-b516-811e141f8170",
     "subcategory_id": "7463af25-3980-479d-8879-89217fcda534",
-    "text": "The injustice of it sat in her chest like a stone � dense, immovable, too large to swallow and too sharp to ignore.",
+    "text": "The injustice of it sat in her chest like a stone — dense, immovable, too large to swallow and too sharp to ignore.",
     "context": "The group project where all the credit went to the one who had done the least work.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "ab92b0c7-c3ac-4fe7-823f-d0fba1ac2b4f",
     "subcategory_id": "1c28bbed-b3c8-47b3-a4c0-5d21b0c0bbc7",
-    "text": "Fear had a smell, she decided � metallic and close, like the air just before lightning strikes.",
+    "text": "Fear had a smell, she decided — metallic and close, like the air just before lightning strikes.",
     "context": "The moment the lights in the building went out without warning during the storm.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "fe7418a2-d7ab-49f8-873c-b6122fa23426",
     "subcategory_id": "6aab1e44-376e-440e-9fa1-548e2c668451",
-    "text": "She exhaled � a long, slow release that seemed to carry everything she had been holding for the past three weeks.",
+    "text": "She exhaled — a long, slow release that seemed to carry everything she had been holding for the past three weeks.",
     "context": "The moment the examination hall doors opened and the paper was confirmed as manageable.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3537,14 +3537,14 @@
   {
     "id": "b73b3300-4658-405f-b5c7-b2e7edadb056",
     "subcategory_id": "a2359af2-9daa-425d-bbc8-b7986fe02bf3",
-    "text": "The sky was doing nothing wrong � it was perfectly blue, perfectly indifferent � and somehow that made everything worse.",
+    "text": "The sky was doing nothing wrong — it was perfectly blue, perfectly indifferent — and somehow that made everything worse.",
     "context": "The beautiful morning that followed the worst night of the year.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "811786ab-75c7-4614-b8b9-9613e0906ef7",
     "subcategory_id": "7463af25-3980-479d-8879-89217fcda534",
-    "text": "Anger had a taste � bitter, metallic � and she could feel it at the back of her throat even when she forced her face to stay still.",
+    "text": "Anger had a taste — bitter, metallic — and she could feel it at the back of her throat even when she forced her face to stay still.",
     "context": "The moment the accusation was made in front of everyone and she had no way to answer it immediately.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3579,7 +3579,7 @@
   {
     "id": "799acfc1-728b-4659-bf01-e0c78bdc3b31",
     "subcategory_id": "a2359af2-9daa-425d-bbc8-b7986fe02bf3",
-    "text": "The goodbye had been ordinary � a wave, a few brief words � and yet it carried the weight of everything that would not be said after.",
+    "text": "The goodbye had been ordinary — a wave, a few brief words — and yet it carried the weight of everything that would not be said after.",
     "context": "The last day of school when no one quite admitted it was the last day.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3600,7 +3600,7 @@
   {
     "id": "aec0880a-955d-4825-bc32-f58e81afff61",
     "subcategory_id": "32c6d8b4-be78-4b8a-947e-9ac4108b7efa",
-    "text": "He laughed � a short, involuntary sound � before he had decided whether the news was good or bad.",
+    "text": "He laughed — a short, involuntary sound — before he had decided whether the news was good or bad.",
     "context": "The announcement of the surprise additional examination that had been added to the schedule.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3664,13 +3664,13 @@
     "id": "978dc5e8-41de-4d48-b4c7-70323e52b2ec",
     "subcategory_id": "32c6d8b4-be78-4b8a-947e-9ac4108b7efa",
     "text": "He blinked. Twice. A third time. The scene in front of him remained stubbornly, impossibly true.",
-    "context": "The morning the garden was covered in snow � an event that had never happened before in Singapore.",
+    "context": "The morning the garden was covered in snow — an event that had never happened before in Singapore.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "270c083c-4ac2-49ee-9d35-938448ae3f0f",
     "subcategory_id": "32c6d8b4-be78-4b8a-947e-9ac4108b7efa",
-    "text": "The sheer unexpectedness of it was almost funny, in the way that impossible things sometimes are � too strange for alarm, too real for disbelief.",
+    "text": "The sheer unexpectedness of it was almost funny, in the way that impossible things sometimes are — too strange for alarm, too real for disbelief.",
     "context": "The discovery that two friends, completely unknown to each other, had bought the same birthday card.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3684,7 +3684,7 @@
   {
     "id": "870581d7-fc34-4b32-b470-d5b1d9936871",
     "subcategory_id": "1c28bbed-b3c8-47b3-a4c0-5d21b0c0bbc7",
-    "text": "Something cold moved through his chest, brief and precise, the way a cloud shadow moves across a field � there and gone and leaving the temperature changed.",
+    "text": "Something cold moved through his chest, brief and precise, the way a cloud shadow moves across a field — there and gone and leaving the temperature changed.",
     "context": "The moment the phone rang and he saw whose name was on the screen.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3712,14 +3712,14 @@
   {
     "id": "8a4e2ed0-dc84-4cbd-99e7-cdc5342cd4fc",
     "subcategory_id": "a2359af2-9daa-425d-bbc8-b7986fe02bf3",
-    "text": "The sadness was not dramatic. It was quiet, polite almost � the kind that sits beside you and asks for nothing, but does not leave.",
+    "text": "The sadness was not dramatic. It was quiet, polite almost — the kind that sits beside you and asks for nothing, but does not leave.",
     "context": "The anniversary of the day that no one else in the family mentioned aloud.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "7a06d940-1093-4a45-9507-b770412ece0d",
     "subcategory_id": "32c6d8b4-be78-4b8a-947e-9ac4108b7efa",
-    "text": "Surprise, it turned out, felt remarkably similar to confusion for the first few seconds � the same blankness, the same inability to form a response.",
+    "text": "Surprise, it turned out, felt remarkably similar to confusion for the first few seconds — the same blankness, the same inability to form a response.",
     "context": "The unexpected appearance of the friend who had moved away two years ago.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3733,7 +3733,7 @@
   {
     "id": "9a0941ce-fc3b-41c2-bc95-3db6beb0753e",
     "subcategory_id": "32c6d8b4-be78-4b8a-947e-9ac4108b7efa",
-    "text": "She did not react immediately. She was, for the moment, entirely somewhere else � a place between the world as it had been and the world as it had suddenly become.",
+    "text": "She did not react immediately. She was, for the moment, entirely somewhere else — a place between the world as it had been and the world as it had suddenly become.",
     "context": "The phone call that changed the plan she had held for the past six months.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3768,7 +3768,7 @@
   {
     "id": "cace6816-76f7-49c8-8c7e-b21913e609c8",
     "subcategory_id": "1c28bbed-b3c8-47b3-a4c0-5d21b0c0bbc7",
-    "text": "She kept checking � the door, the lock, the window � as if the checking itself could hold the night at bay.",
+    "text": "She kept checking — the door, the lock, the window — as if the checking itself could hold the night at bay.",
     "context": "The first night alone in the flat while the family was away.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3782,7 +3782,7 @@
   {
     "id": "8866e6c6-9cf9-4b8d-b873-018f3fa266d1",
     "subcategory_id": "5a8ff241-994f-4a12-a550-4e0fb09961c4",
-    "text": "He pumped his fist once � a small, private celebration between himself and the moment � then composed his face before anyone could see.",
+    "text": "He pumped his fist once — a small, private celebration between himself and the moment — then composed his face before anyone could see.",
     "context": "The goal that put the team ahead with thirty seconds left on the clock.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3796,7 +3796,7 @@
   {
     "id": "6a402244-ef14-404f-9d76-4809fd7d1ca7",
     "subcategory_id": "32c6d8b4-be78-4b8a-947e-9ac4108b7efa",
-    "text": "Her mouth opened, closed, opened again � a goldfish in glass, soundless and astonished.",
+    "text": "Her mouth opened, closed, opened again — a goldfish in glass, soundless and astonished.",
     "context": "The live-stream announcement that named her as the winner of the national competition.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3838,14 +3838,14 @@
   {
     "id": "90e29995-0b01-4c6f-bac6-717f16cd5d6f",
     "subcategory_id": "5a8ff241-994f-4a12-a550-4e0fb09961c4",
-    "text": "Something lifted inside him � light, sudden, entirely unexpected � like a window thrown open in a room that had been shut for too long.",
+    "text": "Something lifted inside him — light, sudden, entirely unexpected — like a window thrown open in a room that had been shut for too long.",
     "context": "The moment the test result revealed a score far better than he had feared.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "94681a42-ce83-4e2d-8ae5-af098c81d6c5",
     "subcategory_id": "5a8ff241-994f-4a12-a550-4e0fb09961c4",
-    "text": "He sat with the feeling for a moment, turning it over carefully, not wanting to rush it � this rare and uncomplicated sense of everything being exactly right.",
+    "text": "He sat with the feeling for a moment, turning it over carefully, not wanting to rush it — this rare and uncomplicated sense of everything being exactly right.",
     "context": "The quiet Sunday afternoon when nothing particular happened but everything felt good.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3866,7 +3866,7 @@
   {
     "id": "6172b239-ca73-41d5-a7b0-55a386dedcb0",
     "subcategory_id": "7463af25-3980-479d-8879-89217fcda534",
-    "text": "The anger was clean, at least � no doubt about its cause, no ambivalence about its target, no residue of shame.",
+    "text": "The anger was clean, at least — no doubt about its cause, no ambivalence about its target, no residue of shame.",
     "context": "The clear-cut unfairness of the situation that required no analysis.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3901,7 +3901,7 @@
   {
     "id": "3a01146c-e639-4f49-b44d-b83cecd8847f",
     "subcategory_id": "a2359af2-9daa-425d-bbc8-b7986fe02bf3",
-    "text": "Sadness had a particular quality at night � heavier than in the daytime, less willing to be reasoned with, more honest about its own weight.",
+    "text": "Sadness had a particular quality at night — heavier than in the daytime, less willing to be reasoned with, more honest about its own weight.",
     "context": "The sleepless hour at two in the morning after the argument that had ended nothing.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3922,14 +3922,14 @@
   {
     "id": "77dbd99f-6838-4950-bd9b-73689715cbfe",
     "subcategory_id": "1c28bbed-b3c8-47b3-a4c0-5d21b0c0bbc7",
-    "text": "His hands betrayed him first � a fine tremor he could not still, visible to anyone who looked closely enough.",
+    "text": "His hands betrayed him first — a fine tremor he could not still, visible to anyone who looked closely enough.",
     "context": "The presentation to the school board where the stakes were higher than any class assignment.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "f166d4cf-83b2-4c16-a3e1-4fc27134628b",
     "subcategory_id": "6aab1e44-376e-440e-9fa1-548e2c668451",
-    "text": "Gratitude and relief arrived together, inseparable � two sides of the same coin, spinning so fast they looked like one.",
+    "text": "Gratitude and relief arrived together, inseparable — two sides of the same coin, spinning so fast they looked like one.",
     "context": "The moment the ambulance arrived and everything was going to be all right after all.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3950,7 +3950,7 @@
   {
     "id": "ea142c90-f6db-4091-a107-4df69251d21c",
     "subcategory_id": "32c6d8b4-be78-4b8a-947e-9ac4108b7efa",
-    "text": "His voice caught on the first syllable of thank you, and what came out was not a word but a sound � unpolished and entirely sincere.",
+    "text": "His voice caught on the first syllable of thank you, and what came out was not a word but a sound — unpolished and entirely sincere.",
     "context": "The surprise gathering organised by classmates on the last day of school.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3971,7 +3971,7 @@
   {
     "id": "d415ab31-6c39-4ad8-bcdd-1b4a6e502894",
     "subcategory_id": "7463af25-3980-479d-8879-89217fcda534",
-    "text": "Something in her had gone very quiet � not the quietness of calm but the quietness of something that had decided it no longer needed to explain itself.",
+    "text": "Something in her had gone very quiet — not the quietness of calm but the quietness of something that had decided it no longer needed to explain itself.",
     "context": "The moment she realised arguing further was pointless and withdrew entirely.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -3992,7 +3992,7 @@
   {
     "id": "b4dbeb96-1529-4059-855a-a4703711b5c2",
     "subcategory_id": "5a8ff241-994f-4a12-a550-4e0fb09961c4",
-    "text": "Everything about the afternoon felt generous � the light, the breeze, the sound of her name called by someone she was glad to see.",
+    "text": "Everything about the afternoon felt generous — the light, the breeze, the sound of her name called by someone she was glad to see.",
     "context": "The last-minute meeting of old friends at the airport food court.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -4027,21 +4027,21 @@
   {
     "id": "83809982-b458-4844-a726-c0af10a1380e",
     "subcategory_id": "6aab1e44-376e-440e-9fa1-548e2c668451",
-    "text": "The knot in his chest � the one he had stopped noticing because it had been there so long � was simply gone.",
+    "text": "The knot in his chest — the one he had stopped noticing because it had been there so long — was simply gone.",
     "context": "The morning after the apology that had been needed for months and finally arrived.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "901681b3-cf9d-4c04-b815-0a6e84afad41",
     "subcategory_id": "6aab1e44-376e-440e-9fa1-548e2c668451",
-    "text": "Relief had a colour today � pale gold, the colour of afternoon light through frosted glass � and it filled every corner of the room.",
+    "text": "Relief had a colour today — pale gold, the colour of afternoon light through frosted glass — and it filled every corner of the room.",
     "context": "The afternoon the doctor said the word clear.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "cf97af5a-bbab-4c92-8d76-96e3486afc4d",
     "subcategory_id": "5a8ff241-994f-4a12-a550-4e0fb09961c4",
-    "text": "He wanted to tell someone, anyone, about the small miracle that had just happened � but found he could not find words big enough to hold it.",
+    "text": "He wanted to tell someone, anyone, about the small miracle that had just happened — but found he could not find words big enough to hold it.",
     "context": "The private triumph of solving the problem everyone else had given up on.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -4062,14 +4062,14 @@
   {
     "id": "2db2cb71-3b0e-4fc0-a88d-f9c5cde1b54d",
     "subcategory_id": "6aab1e44-376e-440e-9fa1-548e2c668451",
-    "text": "She sat down on the nearest surface � a low wall, a step � because her legs had decided, reasonably enough, that they had done enough.",
+    "text": "She sat down on the nearest surface — a low wall, a step — because her legs had decided, reasonably enough, that they had done enough.",
     "context": "The news that the flight had been delayed, not cancelled, and she would make it home for the holiday.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "ad8b324e-5c3e-4a56-9314-adb1ecc1f59e",
     "subcategory_id": "5a8ff241-994f-4a12-a550-4e0fb09961c4",
-    "text": "Happiness had a texture today � warm and slightly rough, like a well-worn sweater � and she wrapped herself in it without apology.",
+    "text": "Happiness had a texture today — warm and slightly rough, like a well-worn sweater — and she wrapped herself in it without apology.",
     "context": "The first day of the school holidays when the whole long summer stretched ahead.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -4083,7 +4083,7 @@
   {
     "id": "880a3941-e03f-4b51-9887-13dac59d9adf",
     "subcategory_id": "7463af25-3980-479d-8879-89217fcda534",
-    "text": "She made a note of every word, every inflection, every choice he had made in delivering the verdict � not to remember it, but because the writing of it helped her not to scream.",
+    "text": "She made a note of every word, every inflection, every choice he had made in delivering the verdict — not to remember it, but because the writing of it helped her not to scream.",
     "context": "The unjust punishment handed down by the teacher who had not listened to her side.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -4097,35 +4097,35 @@
   {
     "id": "3b022b2d-6d44-47af-a616-565e190019b3",
     "subcategory_id": "a2359af2-9daa-425d-bbc8-b7986fe02bf3",
-    "text": "The world had not changed � the streets were the same, the voices the same � and yet she moved through it like a person in a painting, present but unreachable.",
+    "text": "The world had not changed — the streets were the same, the voices the same — and yet she moved through it like a person in a painting, present but unreachable.",
     "context": "The first day back at school after the news that had undone everything.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "f9121ca4-dd40-45a4-9755-50eff8c27818",
     "subcategory_id": "6aab1e44-376e-440e-9fa1-548e2c668451",
-    "text": "The relief was not triumphant but quiet � a settling, like sediment after a storm, everything gradually returning to its natural place.",
+    "text": "The relief was not triumphant but quiet — a settling, like sediment after a storm, everything gradually returning to its natural place.",
     "context": "The reconciliation after the argument that had lasted longer than either of them intended.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "8717672a-ea43-4ebe-8c4c-f32b01ea171c",
     "subcategory_id": "6aab1e44-376e-440e-9fa1-548e2c668451",
-    "text": "He realised he had been moving through the days like a wound spring, and now � finally, suddenly � he could afford to uncoil.",
+    "text": "He realised he had been moving through the days like a wound spring, and now — finally, suddenly — he could afford to uncoil.",
     "context": "The submission of the final project that had consumed six weeks of evenings and weekends.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "923015ab-6322-49a6-b877-21b397daf11f",
     "subcategory_id": "6aab1e44-376e-440e-9fa1-548e2c668451",
-    "text": "The first full breath after days of shallow breathing felt like a kind of luxury � simple, physical, entirely magnificent.",
+    "text": "The first full breath after days of shallow breathing felt like a kind of luxury — simple, physical, entirely magnificent.",
     "context": "The recovery from the chest infection that had made every breath an effort.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
   {
     "id": "6db0d4b3-664a-4a9d-b393-3d5701316b16",
     "subcategory_id": "1c28bbed-b3c8-47b3-a4c0-5d21b0c0bbc7",
-    "text": "She found she could not finish a sentence � her thoughts kept dissolving before she could reach the end of them.",
+    "text": "She found she could not finish a sentence — her thoughts kept dissolving before she could reach the end of them.",
     "context": "The conversation with the teacher that confirmed her suspicions about the failing grade.",
     "created_at": "2026-07-01T02:06:03.110739+00:00"
   },
@@ -4153,21 +4153,21 @@
   {
     "id": "f751001a-e01e-4b8f-96e0-0ff855304175",
     "subcategory_id": "0d61467d-182c-44b1-8455-c2c56da78f01",
-    "text": "A heat radiated from his chest outward � not fever, not exertion � something closer to the physical embodiment of feeling something too strongly to contain it.",
+    "text": "A heat radiated from his chest outward — not fever, not exertion — something closer to the physical embodiment of feeling something too strongly to contain it.",
     "context": "The moment the team won and he was standing at the centre of it.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "adfacd8e-7f4d-4b14-abc5-9335705f4fcd",
     "subcategory_id": "6e5fa3e3-df58-40f2-bdf8-e2cb00ee6083",
-    "text": "The day had the quality of something returned after a long absence � clear air, real shadows, the world sharp-edged and sensible.",
+    "text": "The day had the quality of something returned after a long absence — clear air, real shadows, the world sharp-edged and sensible.",
     "context": "The first good morning after a week of continuous rain.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "87f0a52a-28d3-4178-b8cc-886a0f650d7c",
     "subcategory_id": "0d80a410-d5b3-420a-a3e6-6ee07766607d",
-    "text": "The sun was doing something extraordinary above the void deck � casting its light through the branches of the old angsana tree in a way that made the concrete look briefly, genuinely beautiful.",
+    "text": "The sun was doing something extraordinary above the void deck — casting its light through the branches of the old angsana tree in a way that made the concrete look briefly, genuinely beautiful.",
     "context": "The epilogue scene: the same place that opened the story, now transformed by everything that had happened.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4181,7 +4181,7 @@
   {
     "id": "72a43d4e-8763-4ea8-ac3b-f30f413d4c27",
     "subcategory_id": "0d61467d-182c-44b1-8455-c2c56da78f01",
-    "text": "She swallowed � once, deliberately � and forced her face into the expression she had decided to wear, choosing it the way you choose a coat.",
+    "text": "She swallowed — once, deliberately — and forced her face into the expression she had decided to wear, choosing it the way you choose a coat.",
     "context": "The composure she assembled outside the counsellor\u0027s door before knocking.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4195,14 +4195,14 @@
   {
     "id": "f7ea8a68-aa19-4f12-843a-2afd55cd3283",
     "subcategory_id": "0d61467d-182c-44b1-8455-c2c56da78f01",
-    "text": "Her breath came in short, measured units � she was counting them, four in, hold, four out � because it was the only reliable thing available.",
+    "text": "Her breath came in short, measured units — she was counting them, four in, hold, four out — because it was the only reliable thing available.",
     "context": "The backstage wait before the curtain rose on the school production.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "e78a1992-8112-4b2a-8c87-56fa1f3b0992",
     "subcategory_id": "6e5fa3e3-df58-40f2-bdf8-e2cb00ee6083",
-    "text": "She tilted her face upward for a moment � just a moment � and let the warmth settle on her closed eyelids like a small, specific blessing.",
+    "text": "She tilted her face upward for a moment — just a moment — and let the warmth settle on her closed eyelids like a small, specific blessing.",
     "context": "The pause at the top of the stairs between blocks before heading back inside.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4223,14 +4223,14 @@
   {
     "id": "6e8a5aef-0ac5-4cb5-a56a-7aa3e3b51341",
     "subcategory_id": "0d61467d-182c-44b1-8455-c2c56da78f01",
-    "text": "His throat tightened � not enough to prevent speech, but enough to make each word cost something.",
+    "text": "His throat tightened — not enough to prevent speech, but enough to make each word cost something.",
     "context": "The valedictory speech that had seemed manageable in rehearsal.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "17248b5d-d29e-421d-aff9-06d9fe39ee5b",
     "subcategory_id": "0d80a410-d5b3-420a-a3e6-6ee07766607d",
-    "text": "She chose to remember the good parts � not as denial but as curation, the way a gardener chooses what to cultivate and what to let go.",
+    "text": "She chose to remember the good parts — not as denial but as curation, the way a gardener chooses what to cultivate and what to let go.",
     "context": "The final lines of the reflective essay, written at the end of the year.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4258,7 +4258,7 @@
   {
     "id": "8d0313e3-62ad-4501-ace8-6050fa6010e9",
     "subcategory_id": "074ebced-b9d8-4d2e-9e91-a4172d160538",
-    "text": "The humidity wrapped itself around her the moment she stepped outside � dense, clinging, immediately intimate in the worst possible way.",
+    "text": "The humidity wrapped itself around her the moment she stepped outside — dense, clinging, immediately intimate in the worst possible way.",
     "context": "The emergence from the air-conditioned shopping mall into the pre-monsoon afternoon.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4279,14 +4279,14 @@
   {
     "id": "80b9d7fa-6acf-44ed-a012-7c1c3c3f4bef",
     "subcategory_id": "0d61467d-182c-44b1-8455-c2c56da78f01",
-    "text": "Her stomach dropped � an actual, physical sensation, as if the floor had moved an inch in the wrong direction.",
+    "text": "Her stomach dropped — an actual, physical sensation, as if the floor had moved an inch in the wrong direction.",
     "context": "The name on the discipline list that she had not expected to see.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "5c013cc8-7841-418b-91c7-6d3634976756",
     "subcategory_id": "0d80a410-d5b3-420a-a3e6-6ee07766607d",
-    "text": "Whatever came next, she was ready for it � not because she felt invincible, but because she had survived what she had not been sure she could survive, and that was enough.",
+    "text": "Whatever came next, she was ready for it — not because she felt invincible, but because she had survived what she had not been sure she could survive, and that was enough.",
     "context": "The closing line of the personal recount of a difficult period now past.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4300,21 +4300,21 @@
   {
     "id": "718b9795-739a-43b4-b955-c3fe857e46a1",
     "subcategory_id": "79dd94b0-8112-44f4-85a9-805d7569e531",
-    "text": "Her silence was not empty. It was full � dense with everything she had decided not to say, every word that would have cost too much.",
+    "text": "Her silence was not empty. It was full — dense with everything she had decided not to say, every word that would have cost too much.",
     "context": "The end of the conversation where she could have argued back but chose, finally, not to.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "acc4897b-28c6-4e59-8ddc-3773fa54d6c4",
     "subcategory_id": "79dd94b0-8112-44f4-85a9-805d7569e531",
-    "text": "He told the story as if it had happened to someone else � third person, past tense, safely contained by distance.",
+    "text": "He told the story as if it had happened to someone else — third person, past tense, safely contained by distance.",
     "context": "The account given to the teacher of the incident in the corridor.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "038119b1-1869-47da-adc5-47917a05ee19",
     "subcategory_id": "0d80a410-d5b3-420a-a3e6-6ee07766607d",
-    "text": "The story had no single moment of triumph � just a gradual, unglamorous, deeply real improvement that was better than any dramatic conclusion would have been.",
+    "text": "The story had no single moment of triumph — just a gradual, unglamorous, deeply real improvement that was better than any dramatic conclusion would have been.",
     "context": "The ending of the realistic narrative about the long road back from failure.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4335,14 +4335,14 @@
   {
     "id": "9ce94fc0-17a3-4633-a093-1cfeed2edc2c",
     "subcategory_id": "6e5fa3e3-df58-40f2-bdf8-e2cb00ee6083",
-    "text": "The weather had a generosity about it that felt personal � as if it had noted the date and arranged itself accordingly.",
+    "text": "The weather had a generosity about it that felt personal — as if it had noted the date and arranged itself accordingly.",
     "context": "The rare perfect weather on the day of the school sports carnival.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "fff4c365-8f33-4a3f-8e0c-f48670360220",
     "subcategory_id": "79dd94b0-8112-44f4-85a9-805d7569e531",
-    "text": "She thanked him four times for the same thing � not from forgetfulness but because once did not feel sufficient.",
+    "text": "She thanked him four times for the same thing — not from forgetfulness but because once did not feel sufficient.",
     "context": "The gratitude that kept resurfacing during the conversation with the teacher who had changed things.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4356,7 +4356,7 @@
   {
     "id": "709460c8-5309-482a-9053-77604278dac0",
     "subcategory_id": "79dd94b0-8112-44f4-85a9-805d7569e531",
-    "text": "She spoke about the loss the way you might describe a landscape � from a distance, with careful observation, as though the details belonged to someone else.",
+    "text": "She spoke about the loss the way you might describe a landscape — from a distance, with careful observation, as though the details belonged to someone else.",
     "context": "The interview with the school counsellor six weeks after the bereavement.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4370,21 +4370,21 @@
   {
     "id": "d88aede2-e216-4de3-8316-a979dd3cae9a",
     "subcategory_id": "5f9f681f-8c64-43f1-9190-5d99ab0e5a84",
-    "text": "She turned and walked away, and did not look back � not because the looking would not have cost her, but because it would have cost her too much.",
+    "text": "She turned and walked away, and did not look back — not because the looking would not have cost her, but because it would have cost her too much.",
     "context": "The airport goodbye that both of them had been rehearsing for weeks.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "70e71a0a-883c-4aa3-b828-07071d12be6d",
     "subcategory_id": "0d80a410-d5b3-420a-a3e6-6ee07766607d",
-    "text": "The ending came not with a bang but with a stillness � the particular quietness that follows a long effort finally completed.",
+    "text": "The ending came not with a bang but with a stillness — the particular quietness that follows a long effort finally completed.",
     "context": "The last sentence of the manuscript written at midnight after six months of work.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "1a505cbe-f01e-49b8-8431-e66d085822ec",
     "subcategory_id": "79dd94b0-8112-44f4-85a9-805d7569e531",
-    "text": "Her voice lifted at the end of each sentence in a way that was not a question but sounded like one � a habit she could not break under pressure.",
+    "text": "Her voice lifted at the end of each sentence in a way that was not a question but sounded like one — a habit she could not break under pressure.",
     "context": "The oral examination where nerves made every statement sound uncertain.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4398,7 +4398,7 @@
   {
     "id": "a0983aa4-0d0b-4cfd-b33c-d778bd8374fd",
     "subcategory_id": "79dd94b0-8112-44f4-85a9-805d7569e531",
-    "text": "He told the truth in pieces � not dishonestly, but the way you hand out something valuable, with care, and not all at once.",
+    "text": "He told the truth in pieces — not dishonestly, but the way you hand out something valuable, with care, and not all at once.",
     "context": "The slow disclosure of the full story over the course of a long bus ride.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4412,7 +4412,7 @@
   {
     "id": "297824e9-ad7e-4852-8e11-d27cfb57de8e",
     "subcategory_id": "79dd94b0-8112-44f4-85a9-805d7569e531",
-    "text": "The laugh she gave was short and hollow � a placeholder where a real response had not yet arrived.",
+    "text": "The laugh she gave was short and hollow — a placeholder where a real response had not yet arrived.",
     "context": "The moment someone said something so unexpected that humour was the only available reaction.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4454,14 +4454,14 @@
   {
     "id": "3c21164e-5f6d-4ab8-8cba-0163c830a75d",
     "subcategory_id": "6e5fa3e3-df58-40f2-bdf8-e2cb00ee6083",
-    "text": "The kind of morning that makes promises � of energy, of possibility, of the world being broadly cooperative with human plans.",
+    "text": "The kind of morning that makes promises — of energy, of possibility, of the world being broadly cooperative with human plans.",
     "context": "The day of the school excursion, arriving with the weather it had been ordered.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "80a63882-7fa0-44b5-89a5-9ea3ea23d907",
     "subcategory_id": "79dd94b0-8112-44f4-85a9-805d7569e531",
-    "text": "He spoke quietly, but the quietness of it was not a whisper � it had the weight of something that had been decided before he entered the room.",
+    "text": "He spoke quietly, but the quietness of it was not a whisper — it had the weight of something that had been decided before he entered the room.",
     "context": "The conversation with the coach about why he wanted to quit the team.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4482,14 +4482,14 @@
   {
     "id": "e3d15e1f-d4be-4f20-a532-511d14341ef5",
     "subcategory_id": "6e932fd0-53f6-4eec-8ce6-5e9b14dbafea",
-    "text": "She walked out of the examination hall and kept walking � down the corridor, out the main door, into the brightness � not stopping until the building was behind her.",
+    "text": "She walked out of the examination hall and kept walking — down the corridor, out the main door, into the brightness — not stopping until the building was behind her.",
     "context": "The exit from the final O-Level paper.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "9209b093-79b1-409d-9728-efd004c6aa53",
     "subcategory_id": "5f9f681f-8c64-43f1-9190-5d99ab0e5a84",
-    "text": "The ending was not tragic, exactly. It was ordinary, which was almost worse � a door closing quietly in an empty corridor, no one there to witness it.",
+    "text": "The ending was not tragic, exactly. It was ordinary, which was almost worse — a door closing quietly in an empty corridor, no one there to witness it.",
     "context": "The last day at the old school, discovered too late to be properly marked.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4531,7 +4531,7 @@
   {
     "id": "e9e70084-22bd-4f92-8663-2c194ed32d0f",
     "subcategory_id": "6e932fd0-53f6-4eec-8ce6-5e9b14dbafea",
-    "text": "She traced the length of the corridor from memory, touching the wall at intervals � not for guidance but for comfort.",
+    "text": "She traced the length of the corridor from memory, touching the wall at intervals — not for guidance but for comfort.",
     "context": "The power outage that sent her navigating the school building in complete darkness.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4552,7 +4552,7 @@
   {
     "id": "75a47eea-d326-436f-adfc-5b6f5ed0ccd3",
     "subcategory_id": "5f9f681f-8c64-43f1-9190-5d99ab0e5a84",
-    "text": "She stayed long after the others had gone, unwilling to be the one who decided it was over � as if departing meant agreeing to something she was not ready to sign.",
+    "text": "She stayed long after the others had gone, unwilling to be the one who decided it was over — as if departing meant agreeing to something she was not ready to sign.",
     "context": "The final gathering of the group before everyone went their separate ways.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4566,7 +4566,7 @@
   {
     "id": "4b3bae7b-2fb8-4663-9599-017c4a44f009",
     "subcategory_id": "6e932fd0-53f6-4eec-8ce6-5e9b14dbafea",
-    "text": "He walked as though the ground were slightly uncertain � not limping, but placing each foot with more than ordinary attention.",
+    "text": "He walked as though the ground were slightly uncertain — not limping, but placing each foot with more than ordinary attention.",
     "context": "The recovery walk after the knee injury, the first day the physio had said he could try the corridor alone.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4580,14 +4580,14 @@
   {
     "id": "9d657d65-3931-44bd-a091-34a45ff97fd4",
     "subcategory_id": "074ebced-b9d8-4d2e-9e91-a4172d160538",
-    "text": "Rain arrived the way it does in the tropics � without preliminary, without negotiation, as though the sky had simply run out of patience.",
+    "text": "Rain arrived the way it does in the tropics — without preliminary, without negotiation, as though the sky had simply run out of patience.",
     "context": "The start of the afternoon downpour that had no warning and no ceiling fans to wait under.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "d7365efe-d111-489b-9302-9c61ebafd66a",
     "subcategory_id": "5f9f681f-8c64-43f1-9190-5d99ab0e5a84",
-    "text": "Happiness had visited, stayed long enough to mean something, and moved on � and the space it left behind was shaped exactly like the happiness that had been.",
+    "text": "Happiness had visited, stayed long enough to mean something, and moved on — and the space it left behind was shaped exactly like the happiness that had been.",
     "context": "The essay ending that acknowledges joy and loss in a single breath.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4608,7 +4608,7 @@
   {
     "id": "8724bfe4-d25c-4664-b177-029ec3e91dc8",
     "subcategory_id": "6e932fd0-53f6-4eec-8ce6-5e9b14dbafea",
-    "text": "His movement through the room was careful and minimal � the body language of someone who does not wish to disturb the air.",
+    "text": "His movement through the room was careful and minimal — the body language of someone who does not wish to disturb the air.",
     "context": "The tiptoe through the flat at midnight so as not to wake the sleeping household.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4622,7 +4622,7 @@
   {
     "id": "4ab53411-7e04-4d38-96de-0b2ad289a462",
     "subcategory_id": "5f9f681f-8c64-43f1-9190-5d99ab0e5a84",
-    "text": "The photograph captured a moment that no longer existed in any form except this � a face, a place, a quality of light that was gone and would not come again in the same way.",
+    "text": "The photograph captured a moment that no longer existed in any form except this — a face, a place, a quality of light that was gone and would not come again in the same way.",
     "context": "The closing image of the personal recount: a photograph of a place since changed.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4636,7 +4636,7 @@
   {
     "id": "26564e49-8b43-4aea-9227-a37829c15faa",
     "subcategory_id": "5f9f681f-8c64-43f1-9190-5d99ab0e5a84",
-    "text": "They said goodbye on the platform, the train between them, and neither of them spoke the thing that most needed saying � a fact they would both carry quietly into their separate futures.",
+    "text": "They said goodbye on the platform, the train between them, and neither of them spoke the thing that most needed saying — a fact they would both carry quietly into their separate futures.",
     "context": "The parting at the MRT station at the end of the exchange programme.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4671,7 +4671,7 @@
   {
     "id": "5f17ec9c-fbf8-4123-be82-926008e82990",
     "subcategory_id": "6e932fd0-53f6-4eec-8ce6-5e9b14dbafea",
-    "text": "He walked the way people walk when they are trying not to be watched � too deliberate, each step a fraction too considered.",
+    "text": "He walked the way people walk when they are trying not to be watched — too deliberate, each step a fraction too considered.",
     "context": "The attempt to leave the classroom quietly without drawing attention to the late arrival.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4713,14 +4713,14 @@
   {
     "id": "59ce08e2-6e2b-4e10-b4b0-fef972096205",
     "subcategory_id": "c7a06671-43d9-4279-82eb-94e5a1986fb5",
-    "text": "The world offered itself to her in extraordinary detail � textures, angles, the way sound travelled across the open field � and she received it all without filtering.",
+    "text": "The world offered itself to her in extraordinary detail — textures, angles, the way sound travelled across the open field — and she received it all without filtering.",
     "context": "The first morning of the school camp, standing outside the dormitory just as the light arrived.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "f023ae6a-934f-4ce4-9076-dffc41eb6bb0",
     "subcategory_id": "5f9f681f-8c64-43f1-9190-5d99ab0e5a84",
-    "text": "Whatever had been between them had not ended badly � it had simply, gently, run its course, the way seasons do, without blame and without ceremony.",
+    "text": "Whatever had been between them had not ended badly — it had simply, gently, run its course, the way seasons do, without blame and without ceremony.",
     "context": "The closing of a chapter in a relationship that had changed both people and now needed to complete itself.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4734,21 +4734,21 @@
   {
     "id": "5e57f0bc-039e-4954-b8a7-ba5eb1d3f13e",
     "subcategory_id": "5f9f681f-8c64-43f1-9190-5d99ab0e5a84",
-    "text": "She kept the memory of it pressed between the pages of other memories � small, private, not for sharing � and returned to it only when she needed to be reminded that such things were possible.",
+    "text": "She kept the memory of it pressed between the pages of other memories — small, private, not for sharing — and returned to it only when she needed to be reminded that such things were possible.",
     "context": "The closing thought on the beautiful experience that could not be repeated or extended, only kept.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "0ed50bda-edad-43a1-9c80-b388b9dbcffc",
     "subcategory_id": "5f9f681f-8c64-43f1-9190-5d99ab0e5a84",
-    "text": "The grief was clean, at least. No ambivalence, no confusion � only the clear, honest ache of having loved something well and lost it anyway.",
+    "text": "The grief was clean, at least. No ambivalence, no confusion — only the clear, honest ache of having loved something well and lost it anyway.",
     "context": "The final line of the essay about the beloved pet or teacher or friend now gone.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "4c3e823a-8e4e-49f1-9574-69339c43bcf8",
     "subcategory_id": "0d80a410-d5b3-420a-a3e6-6ee07766607d",
-    "text": "The last chapter closed on something that felt complete � not perfect, because perfection was not what she had been looking for, but genuinely, satisfyingly finished.",
+    "text": "The last chapter closed on something that felt complete — not perfect, because perfection was not what she had been looking for, but genuinely, satisfyingly finished.",
     "context": "The story that ended the way stories sometimes do, in a place that is earned rather than simply assigned.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4762,35 +4762,35 @@
   {
     "id": "a300976f-0e30-4680-a5ac-36555b5a30f1",
     "subcategory_id": "6e932fd0-53f6-4eec-8ce6-5e9b14dbafea",
-    "text": "Each step on the loose gravel announced itself � a small, sharp report that he could not prevent and deeply wished he could.",
+    "text": "Each step on the loose gravel announced itself — a small, sharp report that he could not prevent and deeply wished he could.",
     "context": "The attempt to cross the carpark without waking anyone in the predawn stillness.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "8e4c843d-430d-4be3-80cb-437f7690fe81",
     "subcategory_id": "40ab8a46-ac2d-45c0-a55a-18554583e2f8",
-    "text": "He had expected the lesson to arrive with more fanfare � a moment of clarity, a visible turning point. Instead it had slipped in quietly between two ordinary actions.",
+    "text": "He had expected the lesson to arrive with more fanfare — a moment of clarity, a visible turning point. Instead it had slipped in quietly between two ordinary actions.",
     "context": "The reflection on how the change had happened gradually, not dramatically.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "2e17fd26-f952-49b5-b490-4870d663f6ee",
     "subcategory_id": "40ab8a46-ac2d-45c0-a55a-18554583e2f8",
-    "text": "What she had learned was not a rule but a disposition � a way of attending to the world that could not be unlearned once it had been acquired.",
+    "text": "What she had learned was not a rule but a disposition — a way of attending to the world that could not be unlearned once it had been acquired.",
     "context": "The essay conclusion about the long-term effect of the experience.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "2d15950b-fc93-475f-aa4f-6624444ec871",
     "subcategory_id": "8a92b0b7-2ad2-4a8f-9710-c5c844c6b9a1",
-    "text": "The red of the sunset was so precise, so saturated, that it looked intentional � as if someone had applied it to the cloud with a brush.",
+    "text": "The red of the sunset was so precise, so saturated, that it looked intentional — as if someone had applied it to the cloud with a brush.",
     "context": "The ferry crossing to Batam as the sun set over the Singapore Strait.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "d2d04d94-b7e3-4b50-af08-16ba973cab23",
     "subcategory_id": "8a92b0b7-2ad2-4a8f-9710-c5c844c6b9a1",
-    "text": "Morning came to the city not all at once but in degrees � first the skyline, then the streets, then the pavements, the light descending floor by floor.",
+    "text": "Morning came to the city not all at once but in degrees — first the skyline, then the streets, then the pavements, the light descending floor by floor.",
     "context": "The view from the upper floor of the school building at six-forty-five during early morning CCA.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4811,7 +4811,7 @@
   {
     "id": "dead6540-576e-48bf-87d0-c05b78f944e2",
     "subcategory_id": "8a92b0b7-2ad2-4a8f-9710-c5c844c6b9a1",
-    "text": "Sunset over the HDB rooftops turned the familiar skyline briefly spectacular � the water tanks and aerials and satellite dishes all gold for ten minutes and then ordinary again.",
+    "text": "Sunset over the HDB rooftops turned the familiar skyline briefly spectacular — the water tanks and aerials and satellite dishes all gold for ten minutes and then ordinary again.",
     "context": "The rooftop of the carpark at six-fifteen, the best spot in the estate for the evening light.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4825,7 +4825,7 @@
   {
     "id": "faeeac51-888d-4c04-bfbe-cdf22b6f5938",
     "subcategory_id": "074ebced-b9d8-4d2e-9e91-a4172d160538",
-    "text": "Water ran down the windows in sheets so thick the world outside was reduced to impressions � shapes, colours, movement � nothing precise.",
+    "text": "Water ran down the windows in sheets so thick the world outside was reduced to impressions — shapes, colours, movement — nothing precise.",
     "context": "The classroom on the windward side of the school during the October monsoon.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4839,7 +4839,7 @@
   {
     "id": "fbc21960-d8e0-49e9-bc95-6500dfdf1c3a",
     "subcategory_id": "074ebced-b9d8-4d2e-9e91-a4172d160538",
-    "text": "Thunder spoke directly overhead � not rolling but snapping, immediate, the sound arriving at the same time as the light.",
+    "text": "Thunder spoke directly overhead — not rolling but snapping, immediate, the sound arriving at the same time as the light.",
     "context": "The storm that broke over Bishan Park during the cross-country run.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4860,7 +4860,7 @@
   {
     "id": "d608c2e4-5fc3-4380-a2db-a663eec757c4",
     "subcategory_id": "8a92b0b7-2ad2-4a8f-9710-c5c844c6b9a1",
-    "text": "Dawn light entered the room like a question � tentative, pale, asking whether or not the day was welcome.",
+    "text": "Dawn light entered the room like a question — tentative, pale, asking whether or not the day was welcome.",
     "context": "The very first light through the bedroom window on the morning of the big exam.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4881,7 +4881,7 @@
   {
     "id": "a3925f71-8d21-4407-8b56-1daaf4232011",
     "subcategory_id": "429619cc-4eba-4795-93fa-0041bde45682",
-    "text": "The storm had the quality of inevitability � not fast, not sudden, but certain, approaching the way a conclusion approaches the end of a long argument.",
+    "text": "The storm had the quality of inevitability — not fast, not sudden, but certain, approaching the way a conclusion approaches the end of a long argument.",
     "context": "The build-up over three hours of cloud and pressure and birds going quiet.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4909,7 +4909,7 @@
   {
     "id": "aba4e241-4182-4148-a752-d44d893d1bd3",
     "subcategory_id": "429619cc-4eba-4795-93fa-0041bde45682",
-    "text": "The rain moved across the reservoir like a curtain being drawn � slowly, inevitably, erasing the far bank as it came.",
+    "text": "The rain moved across the reservoir like a curtain being drawn — slowly, inevitably, erasing the far bank as it came.",
     "context": "The view from the MacRitchie treetop walk as the storm moved in from the west.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4923,7 +4923,7 @@
   {
     "id": "b6dad634-5048-4d3d-baf0-1f41fdddd4a5",
     "subcategory_id": "429619cc-4eba-4795-93fa-0041bde45682",
-    "text": "The palm trees were doing something she had never seen before � bowing in one direction and then the other, as if undecided about which way the wind actually wanted to go.",
+    "text": "The palm trees were doing something she had never seen before — bowing in one direction and then the other, as if undecided about which way the wind actually wanted to go.",
     "context": "The typhoon peripheral that brushed Singapore the week before the year-end examinations.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4937,7 +4937,7 @@
   {
     "id": "f3c2a18d-d7c7-4dc4-a91d-c5528ffdf15c",
     "subcategory_id": "074ebced-b9d8-4d2e-9e91-a4172d160538",
-    "text": "The wind came first � a single, testing gust that lifted the nearest napkins from the hawker centre table � and then the sky opened.",
+    "text": "The wind came first — a single, testing gust that lifted the nearest napkins from the hawker centre table — and then the sky opened.",
     "context": "The uncanny stillness, then sudden chaos, of a Sumatran squall arriving over the Strait.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4965,14 +4965,14 @@
   {
     "id": "0590337d-c4e8-467e-97ed-d2e73e05f6fb",
     "subcategory_id": "074ebced-b9d8-4d2e-9e91-a4172d160538",
-    "text": "The lightning was almost beautiful � violet-white, precise, spectacular � and she watched it from the kitchen window with the distant appreciation of someone safely behind glass.",
+    "text": "The lightning was almost beautiful — violet-white, precise, spectacular — and she watched it from the kitchen window with the distant appreciation of someone safely behind glass.",
     "context": "The late evening electrical storm seen from the corridor of the HDB flat.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "8a72299b-dbf4-49f4-b666-1ca7b2018d41",
     "subcategory_id": "429619cc-4eba-4795-93fa-0041bde45682",
-    "text": "The thunder did not roll � it cracked, sharp and domestic, as if it had landed on the next block, not in the clouds above.",
+    "text": "The thunder did not roll — it cracked, sharp and domestic, as if it had landed on the next block, not in the clouds above.",
     "context": "The after-school storm that trapped fifty students in the canteen.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -4986,14 +4986,14 @@
   {
     "id": "033d2b50-5d92-41e8-ba70-ac5b24bad240",
     "subcategory_id": "429619cc-4eba-4795-93fa-0041bde45682",
-    "text": "The flags on the carpark roof were standing straight out, perfectly horizontal, and had been for the past ten minutes � a fact that was becoming hard to ignore.",
+    "text": "The flags on the carpark roof were standing straight out, perfectly horizontal, and had been for the past ten minutes — a fact that was becoming hard to ignore.",
     "context": "The before the first squall of the school sports day, observed from the spectator stands.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "abed9557-0399-4524-b93f-cfdb51898564",
     "subcategory_id": "429619cc-4eba-4795-93fa-0041bde45682",
-    "text": "The silence before the storm was a different kind of silence � not peaceful but held, the world taking a breath before something it could not stop.",
+    "text": "The silence before the storm was a different kind of silence — not peaceful but held, the world taking a breath before something it could not stop.",
     "context": "The campus in the twenty minutes before the afternoon thunderstorm.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5056,14 +5056,14 @@
   {
     "id": "5c35fcfe-3f49-4d5a-8b4b-5e51019f0735",
     "subcategory_id": "c7a06671-43d9-4279-82eb-94e5a1986fb5",
-    "text": "He noted the order of things without knowing why � the cup, the book, the pen, the glasses � arranging the information in his memory as if it might be needed later.",
+    "text": "He noted the order of things without knowing why — the cup, the book, the pen, the glasses — arranging the information in his memory as if it might be needed later.",
     "context": "The visit to the grandmother\u0027s flat that turned out to be the last time he saw it before the clearance.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "9b93834c-24ba-4ea1-90c1-d12b5acf41b8",
     "subcategory_id": "40ab8a46-ac2d-45c0-a55a-18554583e2f8",
-    "text": "There is a particular kind of wisdom that can only be acquired by being wrong � thoroughly, mortifyingly, publicly wrong � and he had now acquired it.",
+    "text": "There is a particular kind of wisdom that can only be acquired by being wrong — thoroughly, mortifyingly, publicly wrong — and he had now acquired it.",
     "context": "The essay about the error in judgment that had been witnessed by everyone and survived by only one.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5091,7 +5091,7 @@
   {
     "id": "fbca22f8-85c9-4479-9571-dd4564005dd8",
     "subcategory_id": "40ab8a46-ac2d-45c0-a55a-18554583e2f8",
-    "text": "He understood now that asking for help was not weakness but efficiency � a shortcut through the particular wilderness of doing everything alone.",
+    "text": "He understood now that asking for help was not weakness but efficiency — a shortcut through the particular wilderness of doing everything alone.",
     "context": "The essay about the stubborn self-sufficiency that had prolonged the difficulty unnecessarily.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5105,21 +5105,21 @@
   {
     "id": "520c6517-b0ef-452e-b6b0-a35821fe3d94",
     "subcategory_id": "c7a06671-43d9-4279-82eb-94e5a1986fb5",
-    "text": "The library held its usual afternoon light � golden, dense, falling at an angle across the study carrels like a series of spotlights aimed at no particular stage.",
+    "text": "The library held its usual afternoon light — golden, dense, falling at an angle across the study carrels like a series of spotlights aimed at no particular stage.",
     "context": "The study session she had arrived early for, which gave her the rare pleasure of seeing the room before it filled.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "9108c392-6139-428c-a779-9778c0d25acc",
     "subcategory_id": "40ab8a46-ac2d-45c0-a55a-18554583e2f8",
-    "text": "The experience had not made her harder. It had made her more careful � a finer, more deliberate instrument than she had been before.",
+    "text": "The experience had not made her harder. It had made her more careful — a finer, more deliberate instrument than she had been before.",
     "context": "The closing paragraph of the personal recount about the loss.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "9ad468a3-55ba-4913-85db-5da998f3a5e3",
     "subcategory_id": "c7a06671-43d9-4279-82eb-94e5a1986fb5",
-    "text": "She watched him the way you watch a clock when time matters � not continuously, but returning to it with reliable frequency.",
+    "text": "She watched him the way you watch a clock when time matters — not continuously, but returning to it with reliable frequency.",
     "context": "The waiting in the departure hall for the delayed flight, monitoring the board and her father\u0027s face in equal measure.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5133,7 +5133,7 @@
   {
     "id": "87a4770a-d8f5-4cc8-a5fe-359197456be8",
     "subcategory_id": "c7a06671-43d9-4279-82eb-94e5a1986fb5",
-    "text": "The graffiti on the underpass wall was new � she could tell because the paint had not yet been dulled by the engine exhaust.",
+    "text": "The graffiti on the underpass wall was new — she could tell because the paint had not yet been dulled by the engine exhaust.",
     "context": "The shortcut to the MRT that she walked every morning and read like a slow-developing text.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5168,14 +5168,14 @@
   {
     "id": "7cfccc7c-51ce-455b-b3a1-4e9011b601b5",
     "subcategory_id": "5ef0133e-dc1f-41d5-b834-3fcdd903c66c",
-    "text": "The road ahead was unlit, unmapped, and entirely hers to navigate � which was, depending on the hour and the mood, either terrifying or magnificent.",
+    "text": "The road ahead was unlit, unmapped, and entirely hers to navigate — which was, depending on the hour and the mood, either terrifying or magnificent.",
     "context": "The open ending of the composition about the choice point.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "b41d3ac8-fb35-4193-b0b8-a9483d010a5e",
     "subcategory_id": "c7a06671-43d9-4279-82eb-94e5a1986fb5",
-    "text": "She caught the micro-expression � a flicker, gone in a quarter of a second � and knew without any further evidence that something was being withheld.",
+    "text": "She caught the micro-expression — a flicker, gone in a quarter of a second — and knew without any further evidence that something was being withheld.",
     "context": "The interview between two classmates she was watching from across the classroom.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5196,14 +5196,14 @@
   {
     "id": "6f7ce8af-caa9-4f3c-8845-ac9c5db08866",
     "subcategory_id": "5ef0133e-dc1f-41d5-b834-3fcdd903c66c",
-    "text": "The last chapter remained unwritten, which was not an absence but an invitation � the story extending itself beyond the page and into time.",
+    "text": "The last chapter remained unwritten, which was not an absence but an invitation — the story extending itself beyond the page and into time.",
     "context": "The composition that ends with the protagonist facing a new beginning.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "9ab121c8-e381-4cb1-a750-3649b38d04d0",
     "subcategory_id": "5ef0133e-dc1f-41d5-b834-3fcdd903c66c",
-    "text": "He turned the corner and stopped, arrested by the view that opened up before him � something he had not expected, not prepared for, and not yet found the language to describe.",
+    "text": "He turned the corner and stopped, arrested by the view that opened up before him — something he had not expected, not prepared for, and not yet found the language to describe.",
     "context": "The open ending that leaves the reader mid-discovery.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5238,14 +5238,14 @@
   {
     "id": "735c2607-a57f-42e3-8e16-22c8d5f97615",
     "subcategory_id": "c7a06671-43d9-4279-82eb-94e5a1986fb5",
-    "text": "The change was so gradual that only someone paying very close attention would have noticed � and she was always paying very close attention.",
+    "text": "The change was so gradual that only someone paying very close attention would have noticed — and she was always paying very close attention.",
     "context": "The friendship that had been cooling for months before the first open argument.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "0953abdb-2f12-4794-8f4c-ff4b0ea24391",
     "subcategory_id": "5ef0133e-dc1f-41d5-b834-3fcdd903c66c",
-    "text": "The sun was setting and would rise again, and what that rising would bring, she could not say � only that she would be there to meet it.",
+    "text": "The sun was setting and would rise again, and what that rising would bring, she could not say — only that she would be there to meet it.",
     "context": "The closing line that ends on forward movement without specifying the destination.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5266,14 +5266,14 @@
   {
     "id": "d4542a0d-aaef-440f-b7a9-ab01952abb4f",
     "subcategory_id": "c7a06671-43d9-4279-82eb-94e5a1986fb5",
-    "text": "She was a collector of small things � the way light fell on a particular afternoon, the exact sound the kettle made before it boiled � things no one else thought worth keeping.",
+    "text": "She was a collector of small things — the way light fell on a particular afternoon, the exact sound the kettle made before it boiled — things no one else thought worth keeping.",
     "context": "The notebook she filled with observations that would eventually find their way into the composition.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "a1a1d488-9149-48e4-a629-fad583674b8a",
     "subcategory_id": "5ef0133e-dc1f-41d5-b834-3fcdd903c66c",
-    "text": "She had more questions now than when she had started � a development she had come to think of not as failure but as progress of a particular kind.",
+    "text": "She had more questions now than when she had started — a development she had come to think of not as failure but as progress of a particular kind.",
     "context": "The composition about learning that ends with curiosity rather than certainty.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5322,14 +5322,14 @@
   {
     "id": "75e2cad7-ebea-4b8e-9604-7cbf1c07040a",
     "subcategory_id": "c7a06671-43d9-4279-82eb-94e5a1986fb5",
-    "text": "The details accumulated over time the way rain fills a vessel � individually negligible, collectively significant.",
+    "text": "The details accumulated over time the way rain fills a vessel — individually negligible, collectively significant.",
     "context": "The slow realisation, over many weeks, that something in the household had shifted.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "66012cfd-79b6-4750-91ab-9503d6197d98",
     "subcategory_id": "0d80a410-d5b3-420a-a3e6-6ee07766607d",
-    "text": "The family sat at the reunion dinner table and the conversation moved the way rivers move � easily, freely, finding its own level � and she thought: this is what healed looks like.",
+    "text": "The family sat at the reunion dinner table and the conversation moved the way rivers move — easily, freely, finding its own level — and she thought: this is what healed looks like.",
     "context": "The first Chinese New Year after the difficult year that the family had come through together.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5343,7 +5343,7 @@
   {
     "id": "0a81c3b8-3a89-483e-a984-8fd08db526b5",
     "subcategory_id": "c7a06671-43d9-4279-82eb-94e5a1986fb5",
-    "text": "She noticed the way his voice changed slightly on the word fine � a flattening, a fraction of a second too short � and stored the observation quietly.",
+    "text": "She noticed the way his voice changed slightly on the word fine — a flattening, a fraction of a second too short — and stored the observation quietly.",
     "context": "The friend who insisted he was okay, and wasn\u0027t.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5357,7 +5357,7 @@
   {
     "id": "38c14021-aff7-41f8-9947-f57e0ea8f46f",
     "subcategory_id": "0d80a410-d5b3-420a-a3e6-6ee07766607d",
-    "text": "He had carried the weight of not knowing for so long that the knowing � good news, the best news � felt like setting down a bag he had almost forgotten was heavy.",
+    "text": "He had carried the weight of not knowing for so long that the knowing — good news, the best news — felt like setting down a bag he had almost forgotten was heavy.",
     "context": "The end of the uncertainty about the scholarship application.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5385,7 +5385,7 @@
   {
     "id": "af1a7df2-5e21-42bf-9e4e-fd26a03d7cd7",
     "subcategory_id": "0d61467d-182c-44b1-8455-c2c56da78f01",
-    "text": "She stood up too quickly and the room swam briefly � a tide of light and shadow that passed in two seconds and left her steadier, somehow.",
+    "text": "She stood up too quickly and the room swam briefly — a tide of light and shadow that passed in two seconds and left her steadier, somehow.",
     "context": "The rise from the examination chair at the end of the three-hour paper.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5413,7 +5413,7 @@
   {
     "id": "85e5a38e-99b2-415b-aae8-74ecba6374a5",
     "subcategory_id": "0d61467d-182c-44b1-8455-c2c56da78f01",
-    "text": "Her fingers found the fabric of her sleeve and held it � not pulling, just holding � the way a child holds something familiar when everything else is unfamiliar.",
+    "text": "Her fingers found the fabric of her sleeve and held it — not pulling, just holding — the way a child holds something familiar when everything else is unfamiliar.",
     "context": "The first day at the new school, standing outside the assembly hall alone.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5434,14 +5434,14 @@
   {
     "id": "cec0e9ea-ac77-475a-b817-3948951499fc",
     "subcategory_id": "0d61467d-182c-44b1-8455-c2c56da78f01",
-    "text": "He went very still � the stillness of an animal that has decided that movement, in this moment, would be a mistake.",
+    "text": "He went very still — the stillness of an animal that has decided that movement, in this moment, would be a mistake.",
     "context": "The kitchen, at midnight, when he heard the sound from the next room that did not belong there.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
   {
     "id": "455c1ae7-f3f1-4b70-8716-a16b830b185d",
     "subcategory_id": "6e5fa3e3-df58-40f2-bdf8-e2cb00ee6083",
-    "text": "Everything seemed slightly more willing than usual today � the bus on time, the queue short, the light exactly right.",
+    "text": "Everything seemed slightly more willing than usual today — the bus on time, the queue short, the light exactly right.",
     "context": "The morning that assembled itself so well it made her suspicious.",
     "created_at": "2026-07-01T02:10:02.846077+00:00"
   },
@@ -5490,7 +5490,7 @@
   {
     "id": "a871ff31-25ca-4c21-8525-705bbdf4a7d5",
     "subcategory_id": "37f63308-19af-4295-8542-e867b15461c6",
-    "text": "The grass was long enough that moving through it created a sound � a soft, papery brushing � that belonged entirely to the field and nowhere else.",
+    "text": "The grass was long enough that moving through it created a sound — a soft, papery brushing — that belonged entirely to the field and nowhere else.",
     "context": "The secondary forest at the edge of the reservoir catchment during the school camp.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5532,7 +5532,7 @@
   {
     "id": "691ef163-97d8-409b-817e-07847d2ee14d",
     "subcategory_id": "37f63308-19af-4295-8542-e867b15461c6",
-    "text": "The sound of the waves at night was different from the sound of the waves in the day � slower, more private, as if the sea spoke a different language to darkness.",
+    "text": "The sound of the waves at night was different from the sound of the waves in the day — slower, more private, as if the sea spoke a different language to darkness.",
     "context": "The Sentosa beach at ten o\u0027clock, the tourist attractions behind them and only the water ahead.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5567,7 +5567,7 @@
   {
     "id": "9bf4a7b8-c919-48d2-8a12-cb8a0977f2f4",
     "subcategory_id": "d6b7acbb-a329-448d-90e4-a95b9d777f6d",
-    "text": "The city offered itself in layers � ground level chaos, mid-air signage, and above it all the indifferent geometry of the office towers.",
+    "text": "The city offered itself in layers — ground level chaos, mid-air signage, and above it all the indifferent geometry of the office towers.",
     "context": "The view from the Helix Bridge looking toward the financial district.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5588,7 +5588,7 @@
   {
     "id": "36fe4ecb-b71f-4b7c-80b1-86646efe9c47",
     "subcategory_id": "d6b7acbb-a329-448d-90e4-a95b9d777f6d",
-    "text": "The overhead bridge offered a few seconds of elevated perspective � the traffic below, the buildings across, the sky a narrow strip above � before returning her to street level.",
+    "text": "The overhead bridge offered a few seconds of elevated perspective — the traffic below, the buildings across, the sky a narrow strip above — before returning her to street level.",
     "context": "The crossing over Commonwealth Avenue on the daily walk between the bus stop and school.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5602,21 +5602,21 @@
   {
     "id": "19c6fcb7-7304-4422-a627-a55444f08f08",
     "subcategory_id": "d6b7acbb-a329-448d-90e4-a95b9d777f6d",
-    "text": "The HDB blocks stood in their long, numbered rows, and the city continued around them as it always had � loud, indifferent, relentless.",
+    "text": "The HDB blocks stood in their long, numbered rows, and the city continued around them as it always had — loud, indifferent, relentless.",
     "context": "The view from the taxi window at night, looking out at the lit-up estate.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "54dd3abe-8eac-404f-9cc6-3691f4ba5797",
     "subcategory_id": "d6b7acbb-a329-448d-90e4-a95b9d777f6d",
-    "text": "Construction had arrived on the next block overnight � hoardings, machinery, the particular percussion of something being prepared to become something else.",
+    "text": "Construction had arrived on the next block overnight — hoardings, machinery, the particular percussion of something being prepared to become something else.",
     "context": "The Monday morning discovery of the new building site across the road from school.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "ecb84956-3236-4ea1-a5c8-46b1084d19ed",
     "subcategory_id": "d6b7acbb-a329-448d-90e4-a95b9d777f6d",
-    "text": "The skyline at night was the city\u0027s most honest portrait � every lit window a working life, every dark one a story temporarily paused.",
+    "text": "The skyline at night was the city\u0027s most honest portrait — every lit window a working life, every dark one a story temporarily paused.",
     "context": "The view from the rooftop carpark of the multi-storey near the estate.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5630,7 +5630,7 @@
   {
     "id": "c39fd059-f58c-4116-a19d-b62c087ac608",
     "subcategory_id": "d6b7acbb-a329-448d-90e4-a95b9d777f6d",
-    "text": "The financial district was silent on Sundays � its buildings present but unpopulated, a city holding its breath between one kind of week and the next.",
+    "text": "The financial district was silent on Sundays — its buildings present but unpopulated, a city holding its breath between one kind of week and the next.",
     "context": "The Sunday walk through Shenton Way during the school heritage trail.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5651,21 +5651,21 @@
   {
     "id": "f8a8acff-d5e5-4375-83a9-76930432cbec",
     "subcategory_id": "d6b7acbb-a329-448d-90e4-a95b9d777f6d",
-    "text": "Every street in Little India on a Sunday evening was an exercise in a different density � bodies, colour, sound, smell � that rewired the senses and made the usual Singapore feel distant.",
+    "text": "Every street in Little India on a Sunday evening was an exercise in a different density — bodies, colour, sound, smell — that rewired the senses and made the usual Singapore feel distant.",
     "context": "The Sunday evening visit to Serangoon Road during the school\u0027s cultural immersion programme.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "d379ce7b-a34c-4d1f-b3da-0fb2d7d9ea41",
     "subcategory_id": "d6b7acbb-a329-448d-90e4-a95b9d777f6d",
-    "text": "The building was forty years old, and its age was worn honestly � the concrete stained, the tiles cracked in patterns that no installer had planned, every imperfection a record of time.",
+    "text": "The building was forty years old, and its age was worn honestly — the concrete stained, the tiles cracked in patterns that no installer had planned, every imperfection a record of time.",
     "context": "The old neighbourhood clinic or community centre that pre-dated all the newer buildings around it.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "19ade1ce-2ae0-49bd-bebd-172878a9624e",
     "subcategory_id": "d6b7acbb-a329-448d-90e4-a95b9d777f6d",
-    "text": "Underneath the highway, the park was doing its best � benches, trees, a fountain � making leisure of the few square metres that infrastructure had not claimed.",
+    "text": "Underneath the highway, the park was doing its best — benches, trees, a fountain — making leisure of the few square metres that infrastructure had not claimed.",
     "context": "The park under the expressway flyover near Queenstown that the old residents used for morning exercise.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5686,7 +5686,7 @@
   {
     "id": "c642bc2b-bc07-409f-aca2-9ff4fb3a0355",
     "subcategory_id": "374f4358-e6ee-46b1-8257-6eda4488efcd",
-    "text": "The bell did not so much ring as vibrate through the walls, the floor, the legs of every chair � a physical rather than merely auditory event.",
+    "text": "The bell did not so much ring as vibrate through the walls, the floor, the legs of every chair — a physical rather than merely auditory event.",
     "context": "The end-of-lesson bell that arrived just as the teacher was mid-sentence.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5700,7 +5700,7 @@
   {
     "id": "3a6606c7-96ad-461e-becc-e8f363667bf4",
     "subcategory_id": "374f4358-e6ee-46b1-8257-6eda4488efcd",
-    "text": "The noticeboard was a democracy of urgency � every piece of information pinned there declared itself important, which meant, in practice, that none of it was read.",
+    "text": "The noticeboard was a democracy of urgency — every piece of information pinned there declared itself important, which meant, in practice, that none of it was read.",
     "context": "The corridor noticeboard between the library and the general office.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5728,7 +5728,7 @@
   {
     "id": "a22bc9f0-4d6c-4ac4-a413-19b67f472a88",
     "subcategory_id": "374f4358-e6ee-46b1-8257-6eda4488efcd",
-    "text": "The examination hall had its own gravity � a heaviness that pulled every face forward and down, a collective weight of concentration that changed the air.",
+    "text": "The examination hall had its own gravity — a heaviness that pulled every face forward and down, a collective weight of concentration that changed the air.",
     "context": "The first morning of the O-Level papers in the sports hall converted for examinations.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5749,14 +5749,14 @@
   {
     "id": "9c7b08de-10c9-44a3-942b-72ce560deedf",
     "subcategory_id": "374f4358-e6ee-46b1-8257-6eda4488efcd",
-    "text": "The assembly hall was empty between periods, and in its emptiness it seemed larger than when it was full � the bleacher rows, the stage, the high ceiling all more present without the bodies that usually obscured them.",
+    "text": "The assembly hall was empty between periods, and in its emptiness it seemed larger than when it was full — the bleacher rows, the stage, the high ceiling all more present without the bodies that usually obscured them.",
     "context": "The shortcut through the empty assembly hall between the canteen and the classroom block.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "15811795-a921-429b-a81a-95306658e4db",
     "subcategory_id": "374f4358-e6ee-46b1-8257-6eda4488efcd",
-    "text": "The canteen at recess was everything the classroom was not � loud, warm, in motion � the decompression chamber between one period of concentration and the next.",
+    "text": "The canteen at recess was everything the classroom was not — loud, warm, in motion — the decompression chamber between one period of concentration and the next.",
     "context": "The ten-minute recess break at the bottom of the timetable, arrived at with considerable relief.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5770,7 +5770,7 @@
   {
     "id": "450f1e1c-e1ed-43a0-8109-c97a377b963a",
     "subcategory_id": "374f4358-e6ee-46b1-8257-6eda4488efcd",
-    "text": "The science lab had a smell that belonged to no other room in the school � chemical and precise, with an undercurrent of old rubber and the ghost of last week\u0027s experiment.",
+    "text": "The science lab had a smell that belonged to no other room in the school — chemical and precise, with an undercurrent of old rubber and the ghost of last week\u0027s experiment.",
     "context": "The double chemistry lesson in the upper secondary laboratory.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5791,14 +5791,14 @@
   {
     "id": "6bc6bdd1-3e69-4282-aadf-27f7627ffcb9",
     "subcategory_id": "9dd0b8a8-c0be-4c05-a66a-d2f51407c08e",
-    "text": "The flat held the smell of last night\u0027s cooking the way a room holds warmth � slowly released, long after the source had been switched off.",
+    "text": "The flat held the smell of last night\u0027s cooking the way a room holds warmth — slowly released, long after the source had been switched off.",
     "context": "The morning after the reunion dinner, the flat still fragrant with the spices of the night before.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "646861a1-da45-4ab8-8c24-d90f99da8ab4",
     "subcategory_id": "9dd0b8a8-c0be-4c05-a66a-d2f51407c08e",
-    "text": "Every family has a particular quality of silence, and she knew this one � the after-dinner settling, the television murmur, the distant sound of dishes � as well as she knew any sound.",
+    "text": "Every family has a particular quality of silence, and she knew this one — the after-dinner settling, the television murmur, the distant sound of dishes — as well as she knew any sound.",
     "context": "The evening in the HDB flat when the whole family was home.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5812,7 +5812,7 @@
   {
     "id": "b0bdd5c4-24f0-468f-9d7c-573c9acf35b4",
     "subcategory_id": "9dd0b8a8-c0be-4c05-a66a-d2f51407c08e",
-    "text": "Afternoon light reached the back bedroom only briefly � a narrow corridor of sun that crossed the floor for about twenty minutes before the building next door absorbed it.",
+    "text": "Afternoon light reached the back bedroom only briefly — a narrow corridor of sun that crossed the floor for about twenty minutes before the building next door absorbed it.",
     "context": "The slice of light on the floor of the flat that she had watched every afternoon for twelve years.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5826,28 +5826,28 @@
   {
     "id": "658633ca-3839-45ec-ab14-874d437fc326",
     "subcategory_id": "9dd0b8a8-c0be-4c05-a66a-d2f51407c08e",
-    "text": "Her desk was an archaeological site, its layers corresponding to the school years � the deepest strata still containing primary school stickers.",
+    "text": "Her desk was an archaeological site, its layers corresponding to the school years — the deepest strata still containing primary school stickers.",
     "context": "The study desk that had not been properly cleared since secondary one.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "3e887951-0111-4599-bb3b-a561464216ac",
     "subcategory_id": "9dd0b8a8-c0be-4c05-a66a-d2f51407c08e",
-    "text": "The sound of her mother\u0027s footsteps in the kitchen at six in the morning was the original alarm clock � more reliable, less ignorable, and warm in a way no device had ever managed.",
+    "text": "The sound of her mother\u0027s footsteps in the kitchen at six in the morning was the original alarm clock — more reliable, less ignorable, and warm in a way no device had ever managed.",
     "context": "The morning routine that had not changed since primary school.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "3af7cc24-5c2f-4836-999a-c0b188aa3035",
     "subcategory_id": "9dd0b8a8-c0be-4c05-a66a-d2f51407c08e",
-    "text": "Home had a temperature � not the temperature measured by the air conditioner, but the emotional temperature, which on a good day was warm and steady and entirely safe.",
+    "text": "Home had a temperature — not the temperature measured by the air conditioner, but the emotional temperature, which on a good day was warm and steady and entirely safe.",
     "context": "The return from the school camp to the flat on a Friday evening.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "c2aa5d8b-6239-4969-8631-cda97c1e2686",
     "subcategory_id": "9dd0b8a8-c0be-4c05-a66a-d2f51407c08e",
-    "text": "The crack in the plaster above the window had been there since she was seven, and she had watched it the way you watch something familiar � not with attention, but with the peripheral awareness of a thing that belongs.",
+    "text": "The crack in the plaster above the window had been there since she was seven, and she had watched it the way you watch something familiar — not with attention, but with the peripheral awareness of a thing that belongs.",
     "context": "The view from the study desk chair that had not moved in nine years.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5861,7 +5861,7 @@
   {
     "id": "930dedbf-5de2-4f5f-b86e-a9ff2e990ea9",
     "subcategory_id": "9dd0b8a8-c0be-4c05-a66a-d2f51407c08e",
-    "text": "She could hear, through the wall, the faint sounds of the family in the next flat � television, voices, a child\u0027s laugh � close enough to feel communal, distant enough to feel private.",
+    "text": "She could hear, through the wall, the faint sounds of the family in the next flat — television, voices, a child\u0027s laugh — close enough to feel communal, distant enough to feel private.",
     "context": "The thin walls of the HDB flat, which made neighbours of everyone without asking.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5882,14 +5882,14 @@
   {
     "id": "0ff90d8d-60ad-4405-81ca-f5d143b641f6",
     "subcategory_id": "9dd0b8a8-c0be-4c05-a66a-d2f51407c08e",
-    "text": "The spare room was a museum of everything the family could not throw away � old textbooks, broken appliances, the exercise equipment that had been used for three months and then repurposed as a clothes rack.",
+    "text": "The spare room was a museum of everything the family could not throw away — old textbooks, broken appliances, the exercise equipment that had been used for three months and then repurposed as a clothes rack.",
     "context": "The storeroom that every HDB flat seemed to contain in the same state of optimistic disorder.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "6dece926-d1a1-4c71-b73a-8782fefa0b02",
     "subcategory_id": "9dd0b8a8-c0be-4c05-a66a-d2f51407c08e",
-    "text": "On rainy afternoons, the flat became its own small world � sealed, warm, the sound of the rain on the external corridor providing a continuous backdrop.",
+    "text": "On rainy afternoons, the flat became its own small world — sealed, warm, the sound of the rain on the external corridor providing a continuous backdrop.",
     "context": "The monsoon afternoon when school was cancelled and the family was home together unplanned.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5903,7 +5903,7 @@
   {
     "id": "42584fc8-7d67-4fb0-9f76-a11016b77865",
     "subcategory_id": "dbad3354-5427-483e-8757-6dbd39b8fa67",
-    "text": "The sound of the hawker centre was its own composition � the hiss of the wok, the clatter of ladles, the shouts of orders across four stalls, all of it held together by the constant overhead fan.",
+    "text": "The sound of the hawker centre was its own composition — the hiss of the wok, the clatter of ladles, the shouts of orders across four stalls, all of it held together by the constant overhead fan.",
     "context": "The sensory experience of Lau Pa Sat on a weekday lunch hour.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5924,7 +5924,7 @@
   {
     "id": "2ba3c7b8-1988-4483-a8da-c303757ffcd8",
     "subcategory_id": "dbad3354-5427-483e-8757-6dbd39b8fa67",
-    "text": "After the meal, the table accumulated its evidence � empty bowls, plastic bags, a scattering of tissue � the archaeology of appetite.",
+    "text": "After the meal, the table accumulated its evidence — empty bowls, plastic bags, a scattering of tissue — the archaeology of appetite.",
     "context": "The table at the end of the hawker centre lunch, before the cleaner arrived.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5945,28 +5945,28 @@
   {
     "id": "c855f022-c3fe-401c-9fde-eda3112aace1",
     "subcategory_id": "dbad3354-5427-483e-8757-6dbd39b8fa67",
-    "text": "Two uncles at the far table were deep in an argument that had clearly been in progress for some time � both gesturing, neither listening, both eating.",
+    "text": "Two uncles at the far table were deep in an argument that had clearly been in progress for some time — both gesturing, neither listening, both eating.",
     "context": "The midday drama at the corner of the void deck kopitiam that was performed with total commitment and zero self-consciousness.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "2cddfbab-4077-4dba-867b-52ac775da84d",
     "subcategory_id": "dbad3354-5427-483e-8757-6dbd39b8fa67",
-    "text": "The tissue paper on the table had been there before they arrived, placed by an unseen hand to reserve the spot � a peculiarly Singaporean act of territorial assertion.",
+    "text": "The tissue paper on the table had been there before they arrived, placed by an unseen hand to reserve the spot — a peculiarly Singaporean act of territorial assertion.",
     "context": "The chope system at work: tissue paper holding a table at the Clementi hawker centre.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "377b214d-e171-49e8-bd1a-d5e9b75f1367",
     "subcategory_id": "54ffc94c-6d88-4e9d-8af3-d7f895fca82d",
-    "text": "She had grown up learning the rhythms of the estate the way other people learn music � by ear, by repetition, until the knowledge lived in the body rather than the mind.",
+    "text": "She had grown up learning the rhythms of the estate the way other people learn music — by ear, by repetition, until the knowledge lived in the body rather than the mind.",
     "context": "The reflection on what it meant to have been a child in the same block for sixteen years.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "c46623a4-9899-4a41-a716-317ac51f602c",
     "subcategory_id": "54ffc94c-6d88-4e9d-8af3-d7f895fca82d",
-    "text": "The void deck at seven in the morning was a different place entirely � the chess table empty, the light flat and low, only the cleaners and the earliest commuters passing through.",
+    "text": "The void deck at seven in the morning was a different place entirely — the chess table empty, the light flat and low, only the cleaners and the earliest commuters passing through.",
     "context": "The daily departure for school when the estate was still in its quiet pre-hour.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -5980,35 +5980,35 @@
   {
     "id": "250d9d01-461a-4e2c-a868-212eba55c016",
     "subcategory_id": "54ffc94c-6d88-4e9d-8af3-d7f895fca82d",
-    "text": "The block has its regulars � the uncle who walks at six, the auntie who hangs laundry at seven, the children who appear at three-thirty � a community assembled by routine rather than arrangement.",
+    "text": "The block has its regulars — the uncle who walks at six, the auntie who hangs laundry at seven, the children who appear at three-thirty — a community assembled by routine rather than arrangement.",
     "context": "The observation of the daily rhythms of the HDB block made from the corridor window.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "8b986a78-f1cf-4ea2-964d-911217b919ea",
     "subcategory_id": "54ffc94c-6d88-4e9d-8af3-d7f895fca82d",
-    "text": "Across the carpark, a window was lit while all the others were dark � a single yellow square floating in the black face of the block, someone\u0027s private three o\u0027clock.",
+    "text": "Across the carpark, a window was lit while all the others were dark — a single yellow square floating in the black face of the block, someone\u0027s private three o\u0027clock.",
     "context": "The late-night insomnia view from the corridor, looking at the otherwise sleeping block.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "6eead31b-4fd1-4805-9115-572c4f5af129",
     "subcategory_id": "54ffc94c-6d88-4e9d-8af3-d7f895fca82d",
-    "text": "The playground equipment was new since last year � the same shapes, different colours � and the children had already forgotten what the old ones looked like.",
+    "text": "The playground equipment was new since last year — the same shapes, different colours — and the children had already forgotten what the old ones looked like.",
     "context": "The town council renovation of the void deck playground during the June holidays.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "fc237785-4c8c-48e4-b0af-42554f6615a4",
     "subcategory_id": "54ffc94c-6d88-4e9d-8af3-d7f895fca82d",
-    "text": "Rain on the flat roof of the linkway created a sound like applause � sustained, rhythmic, entirely without judgment � that followed her from block to block.",
+    "text": "Rain on the flat roof of the linkway created a sound like applause — sustained, rhythmic, entirely without judgment — that followed her from block to block.",
     "context": "The covered walkway between the MRT and the housing blocks during the afternoon monsoon.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "f33e23f4-8fc7-470c-aef4-f1c94dc9d25f",
     "subcategory_id": "54ffc94c-6d88-4e9d-8af3-d7f895fca82d",
-    "text": "The estate had grown old around her � the trees taller, the paint more faded, the residents older � and she had grown up inside it, the two ageing in parallel.",
+    "text": "The estate had grown old around her — the trees taller, the paint more faded, the residents older — and she had grown up inside it, the two ageing in parallel.",
     "context": "The eighteen-year-old\u0027s reflection on the only home she had ever known, the night before leaving for university.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -6022,14 +6022,14 @@
   {
     "id": "34586cdf-04f7-4193-8570-6b07c11ed6dd",
     "subcategory_id": "8edf2191-f916-4937-903b-ec3814f91f94",
-    "text": "The train crossed the elevated section above the PIE and the city spread out on both sides � residential on the left, commercial on the right � in its familiar, orderly plurality.",
+    "text": "The train crossed the elevated section above the PIE and the city spread out on both sides — residential on the left, commercial on the right — in its familiar, orderly plurality.",
     "context": "The view from the North-South line viaduct between Yio Chu Kang and Ang Mo Kio.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "645487fd-8c95-49a4-88fc-2091585927df",
     "subcategory_id": "8edf2191-f916-4937-903b-ec3814f91f94",
-    "text": "The station at midnight was a different station � the same structure, the same signage, but populated only by the tired and the purposeful, stripped of its daytime performance.",
+    "text": "The station at midnight was a different station — the same structure, the same signage, but populated only by the tired and the purposeful, stripped of its daytime performance.",
     "context": "The last train from Orchard after the New Year countdown crowd had thinned.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
@@ -6050,28 +6050,28 @@
   {
     "id": "3fbf0933-891b-4e09-a165-c5f09e7335f9",
     "subcategory_id": "8edf2191-f916-4937-903b-ec3814f91f94",
-    "text": "The train\u0027s reflection tracked them in the tunnel wall � dark, distorted, keeping pace exactly � a companion that disappeared the moment the light came back.",
+    "text": "The train\u0027s reflection tracked them in the tunnel wall — dark, distorted, keeping pace exactly — a companion that disappeared the moment the light came back.",
     "context": "The tunnel stretch on the Circle Line where the carriage was reflected for a full two minutes.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "41dce5b5-a981-45a5-836d-9cad67a8b78f",
     "subcategory_id": "8edf2191-f916-4937-903b-ec3814f91f94",
-    "text": "At peak hour the train was not a vehicle but a condition � a state of shared compression and suspended personal space that everyone endured with the resigned expertise of long practice.",
+    "text": "At peak hour the train was not a vehicle but a condition — a state of shared compression and suspended personal space that everyone endured with the resigned expertise of long practice.",
     "context": "The northbound Circle Line at eight-fifteen on a Monday morning.",
     "created_at": "2026-07-01T02:12:54.866364+00:00"
   },
   {
     "id": "d9a02ef6-1e54-41f1-af71-22e10bf7acf8",
     "subcategory_id": "03b6324b-28c1-470a-93f4-e39aa092ad04",
-    "text": "Petrichor rose from the hot pavement the moment the first drops fell, that instant, vivid smell of earth receiving rain � the most reliable signal that the afternoon had changed its mind.",
+    "text": "Petrichor rose from the hot pavement the moment the first drops fell, that instant, vivid smell of earth receiving rain — the most reliable signal that the afternoon had changed its mind.",
     "context": "The first drops of the afternoon shower on the school\u0027s tarmac path.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
     "id": "84dbf5e2-0040-46ee-a149-652e943abb53",
     "subcategory_id": "03b6324b-28c1-470a-93f4-e39aa092ad04",
-    "text": "The bookshop had its own particular fragrance � paper and ink and the faint suggestion of dust � that she associated with new school years and the particular pleasure of unbroken spines.",
+    "text": "The bookshop had its own particular fragrance — paper and ink and the faint suggestion of dust — that she associated with new school years and the particular pleasure of unbroken spines.",
     "context": "The Popular Bookstore at Bras Basah Complex before the new academic year.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6085,7 +6085,7 @@
   {
     "id": "9dbbc603-5c70-408b-a595-01c33645a89d",
     "subcategory_id": "03b6324b-28c1-470a-93f4-e39aa092ad04",
-    "text": "The sandalwood incense in the temple was not heavy but present � a slow, dignified aroma that belonged to the space as much as the stone floors and carved pillars.",
+    "text": "The sandalwood incense in the temple was not heavy but present — a slow, dignified aroma that belonged to the space as much as the stone floors and carved pillars.",
     "context": "The Chinese temple visit during the Hungry Ghost Festival month.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6099,7 +6099,7 @@
   {
     "id": "c779a9de-5f91-45e9-8ba4-d77930a37be1",
     "subcategory_id": "03b6324b-28c1-470a-93f4-e39aa092ad04",
-    "text": "The scent of rain arriving from the sea carried something ancient about it � salt and ozone and the vast indifference of the ocean � that made the air briefly miraculous.",
+    "text": "The scent of rain arriving from the sea carried something ancient about it — salt and ozone and the vast indifference of the ocean — that made the air briefly miraculous.",
     "context": "The moment before the afternoon monsoon when the wind changed direction and brought the sea smell inland.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6134,28 +6134,28 @@
   {
     "id": "1f7e8477-c409-4cda-a000-e1fa7c1f66c0",
     "subcategory_id": "47ea142f-1534-4fe2-b6e4-0b4503451ccb",
-    "text": "The sound of the sea at this hour was not loud but vast � a constant low breathing that did not demand attention but rewarded it.",
+    "text": "The sound of the sea at this hour was not loud but vast — a constant low breathing that did not demand attention but rewarded it.",
     "context": "The Changi Beach night walk, sitting at the water\u0027s edge after the tourist paths were empty.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
     "id": "188ea27d-91e2-4be9-b98c-d532f0031aec",
     "subcategory_id": "47ea142f-1534-4fe2-b6e4-0b4503451ccb",
-    "text": "The old kopitiam had a particular quiet in the middle of the afternoon � the clatter of lunchtime gone, the dinner rush hours away � a held breath between performances.",
+    "text": "The old kopitiam had a particular quiet in the middle of the afternoon — the clatter of lunchtime gone, the dinner rush hours away — a held breath between performances.",
     "context": "The hawker centre at two-thirty, after the cleaners had passed and before the evening crowd arrived.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
     "id": "5e6d9c07-c685-4a91-b6f7-83e1001d0ebc",
     "subcategory_id": "47ea142f-1534-4fe2-b6e4-0b4503451ccb",
-    "text": "Rain on grass is different from rain on concrete, and she had learned this by standing close enough to the school field to hear the difference � softer, more absorbed, almost gentle.",
+    "text": "Rain on grass is different from rain on concrete, and she had learned this by standing close enough to the school field to hear the difference — softer, more absorbed, almost gentle.",
     "context": "The edge of the shelter during the light morning rain before assembly.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
     "id": "05578920-025d-4724-8d58-4caa3ab2573a",
     "subcategory_id": "0cffdebb-5c76-47a6-acb7-4ee2655e053e",
-    "text": "The chicken rice had been cooked in a stock that took the whole morning to produce, and that investment was present in every mouthful � deep, round, unhurried.",
+    "text": "The chicken rice had been cooked in a stock that took the whole morning to produce, and that investment was present in every mouthful — deep, round, unhurried.",
     "context": "The Hainanese chicken rice from the Tian Tian stall at Maxwell Food Centre.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6169,28 +6169,28 @@
   {
     "id": "6bd96e70-f2a0-4dc0-bc7f-2fac1cf55e9a",
     "subcategory_id": "0cffdebb-5c76-47a6-acb7-4ee2655e053e",
-    "text": "The ais kacang arrived in a bowl that was already melting at the edges, and the first spoonful � syrup and ice and red bean � tasted exactly like a hot afternoon relieved.",
+    "text": "The ais kacang arrived in a bowl that was already melting at the edges, and the first spoonful — syrup and ice and red bean — tasted exactly like a hot afternoon relieved.",
     "context": "The ais kacang at the Chinatown hawker centre after the school field trip.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
     "id": "09d86d07-8022-4008-8079-66295dcc0fb7",
     "subcategory_id": "47ea142f-1534-4fe2-b6e4-0b4503451ccb",
-    "text": "The library settled into its afternoon quiet around her � the rustle of pages, the soft percussion of a keyboard � sounds that existed to fill rather than disturb the silence.",
+    "text": "The library settled into its afternoon quiet around her — the rustle of pages, the soft percussion of a keyboard — sounds that existed to fill rather than disturb the silence.",
     "context": "The post-lunch study period in the school library during revision week.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
     "id": "6173cd66-ba04-43d1-9848-67e97e97d863",
     "subcategory_id": "47ea142f-1534-4fe2-b6e4-0b4503451ccb",
-    "text": "The scratching of thirty pens during the examination was a soft, collective sound � purposeful, rhythmic � the sound of effort made audible.",
+    "text": "The scratching of thirty pens during the examination was a soft, collective sound — purposeful, rhythmic — the sound of effort made audible.",
     "context": "The examination hall during the written paper, the only sound the pens.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
     "id": "aaca65f8-7239-4e34-a849-aeda953fa13a",
     "subcategory_id": "1f087278-f5ee-40a9-a2ae-f75038c22d19",
-    "text": "Construction noise entered the classroom through the closed windows � not muffled but slightly softened, still insistent, still capable of derailing a thought mid-formation.",
+    "text": "Construction noise entered the classroom through the closed windows — not muffled but slightly softened, still insistent, still capable of derailing a thought mid-formation.",
     "context": "The pile-driving from the building site adjacent to the school that had been ongoing since February.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6204,7 +6204,7 @@
   {
     "id": "aefb7694-e0de-4209-828b-692ffe605e51",
     "subcategory_id": "1f087278-f5ee-40a9-a2ae-f75038c22d19",
-    "text": "The aircraft overhead was so low that the sound arrived before the plane was visible and continued long after it had passed from sight � a prolonged, inescapable intrusion.",
+    "text": "The aircraft overhead was so low that the sound arrived before the plane was visible and continued long after it had passed from sight — a prolonged, inescapable intrusion.",
     "context": "The flight path over Toa Payoh that the residents had learned to live with.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6225,7 +6225,7 @@
   {
     "id": "aab8293b-2551-4ab8-b14b-3e76d29b09cb",
     "subcategory_id": "0cffdebb-5c76-47a6-acb7-4ee2655e053e",
-    "text": "The durian was polarising in the way that things are when they are too specific, too intense, too personal to be experienced neutrally � but to her, it tasted like her grandfather\u0027s garden.",
+    "text": "The durian was polarising in the way that things are when they are too specific, too intense, too personal to be experienced neutrally — but to her, it tasted like her grandfather\u0027s garden.",
     "context": "The family durian feast at the Geylang stall on a Saturday night in the June season.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6246,14 +6246,14 @@
   {
     "id": "f9907fb8-a778-4549-8f72-7c4c5a69d041",
     "subcategory_id": "1f087278-f5ee-40a9-a2ae-f75038c22d19",
-    "text": "The MRT station at Raffles Place during peak hour was a single, sustained roar � shoes, wheels, voices, escalators � that defeated the possibility of thought.",
+    "text": "The MRT station at Raffles Place during peak hour was a single, sustained roar — shoes, wheels, voices, escalators — that defeated the possibility of thought.",
     "context": "The passage through the busiest interchange on the morning rush.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
     "id": "f8924716-3761-40a8-853d-4e3142ed08d0",
     "subcategory_id": "1f087278-f5ee-40a9-a2ae-f75038c22d19",
-    "text": "The wet market at peak hour was a sound environment without parallel � the hacking of cleavers, the shouts of prices, the squeal of carts on wet tiles � all of it simultaneous.",
+    "text": "The wet market at peak hour was a sound environment without parallel — the hacking of cleavers, the shouts of prices, the squeal of carts on wet tiles — all of it simultaneous.",
     "context": "The Tekka Centre market at eight in the morning during the school holiday.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6267,14 +6267,14 @@
   {
     "id": "1e1aef0a-bf64-4d8a-8af1-a2bf0ac7a499",
     "subcategory_id": "1f087278-f5ee-40a9-a2ae-f75038c22d19",
-    "text": "The lion dance drum hit at close range was not a sound so much as an event � the kind that reorganised the air inside the chest and left the ears ringing for minutes after.",
+    "text": "The lion dance drum hit at close range was not a sound so much as an event — the kind that reorganised the air inside the chest and left the ears ringing for minutes after.",
     "context": "The lion dance performance in the void deck on the first morning of Chinese New Year.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
     "id": "48fe3f71-7b3d-4d56-bf0d-1a40e6254389",
     "subcategory_id": "0cffdebb-5c76-47a6-acb7-4ee2655e053e",
-    "text": "The bak kut teh broth had been simmering since before dawn, and the depth of it � herbal, peppery, long � was something that could not be rushed or replicated in an hour.",
+    "text": "The bak kut teh broth had been simmering since before dawn, and the depth of it — herbal, peppery, long — was something that could not be rushed or replicated in an hour.",
     "context": "The Sunday morning bak kut teh breakfast at the Balestier Road shop.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6295,14 +6295,14 @@
   {
     "id": "4d6aca8f-c76e-4ee6-ba7f-270591b88516",
     "subcategory_id": "0cffdebb-5c76-47a6-acb7-4ee2655e053e",
-    "text": "The mango pudding was cold and sweet and slightly floral, and eating it felt like a small, formal conclusion to the meal � a pleasant full stop.",
+    "text": "The mango pudding was cold and sweet and slightly floral, and eating it felt like a small, formal conclusion to the meal — a pleasant full stop.",
     "context": "The Hong Kong dessert shop at Chinatown Point after the dim sum lunch.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
     "id": "1e816469-2e2c-4eba-81c5-951f8ae38264",
     "subcategory_id": "13194536-1b8e-46f9-b33c-457032bd9232",
-    "text": "The cotton uniform had been washed so many times it had become something closer to softness itself � not fabric, but the memory of fabric.",
+    "text": "The cotton uniform had been washed so many times it had become something closer to softness itself — not fabric, but the memory of fabric.",
     "context": "The secondary four uniform in the final term, worn thin by four years of daily use.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6316,7 +6316,7 @@
   {
     "id": "97d40f8d-e351-4825-90b9-c94cbf7ca9bd",
     "subcategory_id": "13194536-1b8e-46f9-b33c-457032bd9232",
-    "text": "She ran her fingers along the teak railing of the old shophouse staircase � smooth from a century of the same gesture repeated by a hundred different hands.",
+    "text": "She ran her fingers along the teak railing of the old shophouse staircase — smooth from a century of the same gesture repeated by a hundred different hands.",
     "context": "The heritage building tour of Baba House on Neil Road.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6365,7 +6365,7 @@
   {
     "id": "d348b36a-84b8-4f0b-af09-4c8b9f170577",
     "subcategory_id": "3a994a89-64b1-465a-964e-c26ffaa4c4cb",
-    "text": "The old sofa had achieved a specific, irreplaceable softness � the product of years of being sat on by the same people � that no new furniture could replicate.",
+    "text": "The old sofa had achieved a specific, irreplaceable softness — the product of years of being sat on by the same people — that no new furniture could replicate.",
     "context": "The living room sofa that had been in the flat for fifteen years and was now perfectly formed to the family.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6407,14 +6407,14 @@
   {
     "id": "0a763af8-b676-4e42-a346-a812f4199847",
     "subcategory_id": "1572c1cd-4799-4cf1-b69a-32f51bff2770",
-    "text": "The excitement of the previous weeks had been like a debt, and the bad news was the repayment � swift, impersonal, and complete.",
+    "text": "The excitement of the previous weeks had been like a debt, and the bad news was the repayment — swift, impersonal, and complete.",
     "context": "The rejection from the school leadership programme she had spent two months preparing for.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
     "id": "dcd27033-d490-45cb-9214-d49939e871fb",
     "subcategory_id": "8c3d8045-3166-4dd7-b7d3-8330cde86a05",
-    "text": "The applause was for him � specifically, deservedly, as a result of something he had done and done well � and he stood in it without deflecting, without shrinking, without apology.",
+    "text": "The applause was for him — specifically, deservedly, as a result of something he had done and done well — and he stood in it without deflecting, without shrinking, without apology.",
     "context": "The curtain call at the end of the school production where he had the lead role.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6435,7 +6435,7 @@
   {
     "id": "155c07fd-4dba-4b61-afb6-b1925378efe9",
     "subcategory_id": "8c3d8045-3166-4dd7-b7d3-8330cde86a05",
-    "text": "The confidence was new, and like new things it required attention, a deliberate act of maintenance � but it was real, and it was hers.",
+    "text": "The confidence was new, and like new things it required attention, a deliberate act of maintenance — but it was real, and it was hers.",
     "context": "The girl who had been voted class representative for the first time after years of stepping back.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6450,7 +6450,7 @@
     "id": "c2cfd15d-d09d-41cc-8780-cf6188d9cac9",
     "subcategory_id": "8c3d8045-3166-4dd7-b7d3-8330cde86a05",
     "text": "She had been afraid, and then she had done the thing anyway, and the having-done-it changed something in the structure of what she believed herself capable of.",
-    "context": "The reflection on the public performance that had been terrifying and then � somehow � fine.",
+    "context": "The reflection on the public performance that had been terrifying and then — somehow — fine.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
@@ -6463,7 +6463,7 @@
   {
     "id": "3ef1a991-b3c3-48ef-9925-521125837053",
     "subcategory_id": "1572c1cd-4799-4cf1-b69a-32f51bff2770",
-    "text": "The plan she had made so carefully dissolved on contact with reality, leaving nothing but the components � effort, hope, preparation � without the outcome they had been built toward.",
+    "text": "The plan she had made so carefully dissolved on contact with reality, leaving nothing but the components — effort, hope, preparation — without the outcome they had been built toward.",
     "context": "The project proposal turned down by the teacher-in-charge.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6477,7 +6477,7 @@
   {
     "id": "2318f475-244e-466a-b058-54e3386d5409",
     "subcategory_id": "8c3d8045-3166-4dd7-b7d3-8330cde86a05",
-    "text": "She had prepared for this moment for six months, and now that it was here, every hour of preparation was present with her � a quiet army, waiting at her back.",
+    "text": "She had prepared for this moment for six months, and now that it was here, every hour of preparation was present with her — a quiet army, waiting at her back.",
     "context": "The opening of the oral examination after a full semester of dedicated preparation.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6498,7 +6498,7 @@
   {
     "id": "e4d3201e-69b8-4b0c-a95c-834e15620110",
     "subcategory_id": "62104673-ed6e-40af-a32b-c9609c7308d3",
-    "text": "Being known � truly, specifically, in the way that requires years of attention � was, she had come to understand, the rarest and most generous gift one person could give another.",
+    "text": "Being known — truly, specifically, in the way that requires years of attention — was, she had come to understand, the rarest and most generous gift one person could give another.",
     "context": "The closing reflection of the personal recount about the person who understood her best.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6512,7 +6512,7 @@
   {
     "id": "b48cafb6-e314-4ddd-b575-e12906260f63",
     "subcategory_id": "62104673-ed6e-40af-a32b-c9609c7308d3",
-    "text": "The way she fixed his collar before the class photograph, without his asking, without a word � that was the whole thing, compressed into six seconds.",
+    "text": "The way she fixed his collar before the class photograph, without his asking, without a word — that was the whole thing, compressed into six seconds.",
     "context": "The small gesture before the school photograph that said everything that was never said.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6533,7 +6533,7 @@
   {
     "id": "148b17f3-4490-43b3-9475-d1903a4d4e2b",
     "subcategory_id": "62104673-ed6e-40af-a32b-c9609c7308d3",
-    "text": "Love, she was learning, was not a feeling that arrived once and stayed. It was a practice � small, daily, specific � a choice renewed so many times it became a character.",
+    "text": "Love, she was learning, was not a feeling that arrived once and stayed. It was a practice — small, daily, specific — a choice renewed so many times it became a character.",
     "context": "The essay conclusion on the theme of family, written at the end of the personal recount.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
@@ -6554,14 +6554,14 @@
   {
     "id": "cd3e2067-a57c-4730-bf3c-2c406f3a05e9",
     "subcategory_id": "62104673-ed6e-40af-a32b-c9609c7308d3",
-    "text": "She watched her parents in the kitchen � the small, unremarked choreography of two people who had been moving around each other for thirty years � and understood, for the first time, what love looked like from the outside.",
+    "text": "She watched her parents in the kitchen — the small, unremarked choreography of two people who had been moving around each other for thirty years — and understood, for the first time, what love looked like from the outside.",
     "context": "The observation from the doorway of the kitchen on an ordinary Sunday morning.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   },
   {
     "id": "2b2f6c4f-e9f1-4a2d-b027-b4f713742ddc",
     "subcategory_id": "1572c1cd-4799-4cf1-b69a-32f51bff2770",
-    "text": "The door closed � literally, an actual door � and she stood on the outside of it and understood, in the simplest possible way, that this particular chapter was done.",
+    "text": "The door closed — literally, an actual door — and she stood on the outside of it and understood, in the simplest possible way, that this particular chapter was done.",
     "context": "The final audition that ended with a polite no and a closed rehearsal room door.",
     "created_at": "2026-07-01T02:14:50.081094+00:00"
   }
