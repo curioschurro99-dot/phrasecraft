@@ -100,12 +100,12 @@ export default function AdminPage({ onBack }: { onBack: () => void }) {
               if (e.key === "Enter") handleAdd();
             }}
             placeholder="student@school.edu"
-            className="w-full bg-white border border-[#E8E8ED] rounded-xl pl-10 pr-4 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#2C3E50] focus:ring-1 focus:ring-[#2C3E50] transition-all"
+            className="w-full bg-white border border-[#E8E8ED] rounded-xl pl-10 pr-4 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#0071E3] focus:ring-1 focus:ring-[#0071E3] transition-all"
           />
         </div>
         <button
           onClick={handleAdd}
-          className="w-10 h-10 bg-[#2C3E50] rounded-xl flex items-center justify-center hover:bg-[#1a252f] transition-colors active:scale-95 shrink-0"
+          className="w-10 h-10 bg-[#0071E3] rounded-xl flex items-center justify-center hover:bg-[#0062C4] transition-colors active:scale-95 shrink-0"
         >
           <Plus size={18} className="text-white" />
         </button>
@@ -113,7 +113,7 @@ export default function AdminPage({ onBack }: { onBack: () => void }) {
 
       {loading ? (
         <div className="flex items-center justify-center py-8">
-          <div className="w-5 h-5 border-2 border-[#E8E8ED] border-t-[#2C3E50] rounded-full animate-spin" />
+          <div className="w-5 h-5 border-2 border-[#E8E8ED] border-t-[#0071E3] rounded-full animate-spin" />
         </div>
       ) : emails.length === 0 ? (
         <div className="flex flex-col items-center justify-center py-8 text-center">

@@ -29,5 +29,36 @@ CREATE POLICY "authenticated_can_delete"
 INSERT INTO allowed_emails (email) VALUES ('deeppurpledye@gmail.com')
 ON CONFLICT (email) DO NOTHING;
 
--- 6. Disable email confirmation (required for students):
+-- 6. Create the custom_phrases table (syncs across devices)
+CREATE TABLE IF NOT EXISTS custom_phrases (
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  text text NOT NULL,
+  context text NOT NULL,
+  category_id text NOT NULL,
+  subcategory_id text NOT NULL,
+  category_name text NOT NULL,
+  subcategory_name text NOT NULL,
+  user_id uuid NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE,
+  user_email text NOT NULL,
+  created_at timestamptz DEFAULT now()
+);
+
+ALTER TABLE custom_phrases ENABLE ROW LEVEL SECURITY;
+
+-- Each student can only see their own phrases
+CREATE POLICY "own_phrases_select"
+  ON custom_phrases FOR SELECT
+  USING (user_id = auth.uid());
+
+-- Insert is forced to own user_id by both app and RLS
+CREATE POLICY "own_phrases_insert"
+  ON custom_phrases FOR INSERT
+  WITH CHECK (user_id = auth.uid());
+
+-- Only the owner can delete their own phrases
+CREATE POLICY "own_phrases_delete"
+  ON custom_phrases FOR DELETE
+  USING (user_id = auth.uid());
+
+-- 7. Disable email confirmation (required for students):
 -- Go to Auth > Settings > General > "Confirm email" → OFF

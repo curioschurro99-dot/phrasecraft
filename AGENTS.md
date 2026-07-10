@@ -8,7 +8,7 @@
 | Build     | Vite 6 + `@vitejs/plugin-react`                        |
 | Styling   | Tailwind CSS 4 via `@import "tailwindcss"`             |
 | Icons     | Lucide React                                           |
-| State     | `localStorage`-backed React state (`src/lib/store.ts`) |
+| State     | `localStorage`-backed (favorites) + Supabase-backed (custom phrases) |
 | Language  | TypeScript (strict mode)                               |
 
 ## Workflow
@@ -122,7 +122,7 @@ scripts/auto-commit.ps1 "chore: update dependencies"
 - **No comments** in source files — code should be self-documenting.
 - **No emojis** unless the user explicitly requests them.
 - **Components:** Look at existing components before creating new ones — follow same patterns for imports, typing, and structure.
-- **State mutations:** Always use `useLocalStorage` hook from `src/lib/store.ts` for persistent state; use React `useState` for ephemeral UI state.
+- **State mutations:** Use `useLocalStorage` hook from `src/lib/store.ts` for device-local persistent state (favorites). Use `useCustomPhrases` hook from `src/lib/custom-phrases.ts` for cross-device state. Use React `useState` for ephemeral UI state.
 - **Types:** Keep domain types as local types near where they're used, or extract to `src/data/` JSON files for static data.
 - **File structure:**
   - `src/components/` — React components
@@ -131,6 +131,13 @@ scripts/auto-commit.ps1 "chore: update dependencies"
   - `src/App.tsx` — main app component
 
 ## Lessons Learned
+
+### 2026-07-10 — Supabase-backed custom phrases + Tailwind v4 fix
+
+- **Supabase-backed state pattern:** For state that needs to sync across devices (custom phrases), use a custom hook (`useCustomPhrases`) that reads/writes Supabase directly. Keep `useLocalStorage` for truly device-local state (favorites).
+- **Tailwind v4 needs the Vite plugin:** `@import "tailwindcss"` in CSS is not enough — you must install `@tailwindcss/vite` and add it to `vite.config.ts` plugins array **before** `@vitejs/plugin-react`. Without it, no utility classes are generated in the build output.
+- **Initials from email:** `getInitials()` derived from the local-part of the email (split by `.`, `_`, `-`) is good enough for a classroom tool. No separate profile table needed.
+- **RLS for user-scoped data:** The pattern `user_id = auth.uid()` for SELECT/INSERT/DELETE is simple and secure. The app must also pass `user_id` at insert time — RLS enforces it as a backstop.
 
 ### 2026-07-10 — Adding Supabase Auth to a static Vite app
 

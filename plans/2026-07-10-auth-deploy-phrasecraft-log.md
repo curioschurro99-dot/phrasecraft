@@ -4,23 +4,23 @@
 
 ### New files
 
-| File | Description |
-|---|---|
-| `src/lib/supabase.ts` | Supabase browser client using VITE_ env vars |
-| `src/lib/auth-context.tsx` | Auth context provider with session, user, isAdmin, signOut |
-| `src/pages/LoginPage.tsx` | Email/password sign-in form with show/hide password |
+| File                       | Description                                                       |
+| -------------------------- | ----------------------------------------------------------------- |
+| `src/lib/supabase.ts`      | Supabase browser client using VITE_ env vars                      |
+| `src/lib/auth-context.tsx` | Auth context provider with session, user, isAdmin, signOut        |
+| `src/pages/LoginPage.tsx`  | Email/password sign-in form with show/hide password               |
 | `src/pages/SignupPage.tsx` | Sign-up form that checks `allowed_emails` before creating account |
-| `src/pages/AdminPage.tsx` | Manage students page — add/remove emails from allow list |
-| `.env` | Environment variables for Supabase URL, anon key, and admin email |
-| `supabase-setup.sql` | SQL script to create `allowed_emails` table with RLS policies |
+| `src/pages/AdminPage.tsx`  | Manage students page — add/remove emails from allow list          |
+| `.env`                     | Environment variables for Supabase URL, anon key, and admin email |
+| `supabase-setup.sql`       | SQL script to create `allowed_emails` table with RLS policies     |
 
 ### Modified files
 
-| File | Changes |
-|---|---|
-| `src/App.tsx` | Wrapped app in `AuthProvider`; added auth gating (login/signup when not authenticated); added admin tab in nav; added sign-out button in header; added admin view routing |
-| `package.json` | Added `@supabase/supabase-js` dependency |
-| `.gitignore` | Added `.env` to prevent committing secrets |
+| File           | Changes                                                                                                                                                                   |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `src/App.tsx`  | Wrapped app in `AuthProvider`; added auth gating (login/signup when not authenticated); added admin tab in nav; added sign-out button in header; added admin view routing |
+| `package.json` | Added `@supabase/supabase-js` dependency                                                                                                                                  |
+| `.gitignore`   | Added `.env` to prevent committing secrets                                                                                                                                |
 
 ## Bugs encountered
 

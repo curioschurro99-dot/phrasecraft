@@ -1,16 +1,5 @@
 import { useState } from "react";
 
-export interface CustomPhrase {
-  id: string;
-  text: string;
-  context: string;
-  category_id: string;
-  subcategory_id: string;
-  category_name: string;
-  subcategory_name: string;
-  created_at: string;
-}
-
 export interface Favorite {
   id: string;
   text: string;

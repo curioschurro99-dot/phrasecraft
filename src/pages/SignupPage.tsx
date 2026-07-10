@@ -56,9 +56,9 @@ export default function SignupPage({ onToggleForm }: { onToggleForm: () => void 
 
   return (
     <div className="min-h-screen bg-[#F5F5F7] flex items-center justify-center px-4">
-      <div className="w-full max-w-sm">
+      <div className="w-full max-w-md">
         <div className="flex items-center justify-center gap-2 mb-8">
-          <BookMarked size={28} strokeWidth={2} className="text-[#2C3E50]" />
+          <BookMarked size={28} strokeWidth={2} className="text-[#0071E3]" />
           <h1 className="text-2xl font-semibold text-[#1D1D1F] tracking-tight">PhraseCraft</h1>
         </div>
 
@@ -82,7 +82,7 @@ export default function SignupPage({ onToggleForm }: { onToggleForm: () => void 
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="you@school.edu"
                   required
-                  className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl pl-10 pr-4 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#2C3E50] focus:ring-1 focus:ring-[#2C3E50] transition-all"
+                  className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl pl-10 pr-4 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#0071E3] focus:ring-1 focus:ring-[#0071E3] transition-all"
                 />
               </div>
             </div>
@@ -101,7 +101,7 @@ export default function SignupPage({ onToggleForm }: { onToggleForm: () => void 
                   placeholder="At least 6 characters"
                   required
                   minLength={6}
-                  className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl pl-10 pr-10 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#2C3E50] focus:ring-1 focus:ring-[#2C3E50] transition-all"
+                  className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl pl-10 pr-10 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#0071E3] focus:ring-1 focus:ring-[#0071E3] transition-all"
                 />
                 <button
                   type="button"
@@ -123,7 +123,7 @@ export default function SignupPage({ onToggleForm }: { onToggleForm: () => void 
                 onChange={(e) => setConfirmPassword(e.target.value)}
                 placeholder="Re-enter your password"
                 required
-                className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl px-4 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#2C3E50] focus:ring-1 focus:ring-[#2C3E50] transition-all"
+                className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl px-4 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#0071E3] focus:ring-1 focus:ring-[#0071E3] transition-all"
               />
             </div>
 
@@ -134,7 +134,7 @@ export default function SignupPage({ onToggleForm }: { onToggleForm: () => void 
             <button
               type="submit"
               disabled={loading}
-              className="w-full bg-[#2C3E50] text-white text-sm font-semibold py-2.5 rounded-xl hover:bg-[#1a252f] active:scale-[0.98] transition-all disabled:opacity-50"
+              className="w-full bg-[#0071E3] text-white text-sm font-semibold py-2.5 rounded-xl hover:bg-[#0062C4] active:scale-[0.98] transition-all disabled:opacity-50"
             >
               {loading ? "Creating account..." : "Create account"}
             </button>
@@ -142,7 +142,7 @@ export default function SignupPage({ onToggleForm }: { onToggleForm: () => void 
 
           <p className="text-xs text-[#86868B] text-center mt-5">
             Already have an account?{" "}
-            <button onClick={onToggleForm} className="text-[#2C3E50] font-semibold hover:underline">
+            <button onClick={onToggleForm} className="text-[#0071E3] font-semibold hover:underline">
               Sign in
             </button>
           </p>

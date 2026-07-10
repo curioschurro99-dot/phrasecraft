@@ -20,7 +20,8 @@ import categoriesData from "./data/categories.json";
 import subcategoriesData from "./data/subcategories.json";
 import phrasesData from "./data/phrases.json";
 import { getIcon } from "./lib/icons";
-import { useLocalStorage, type CustomPhrase, type Favorite } from "./lib/store";
+import { useLocalStorage, type Favorite } from "./lib/store";
+import { useCustomPhrases, getInitials, type CustomPhrase } from "./lib/custom-phrases";
 import { lookupWord, type DictionaryResult } from "./lib/dictionary";
 import { AuthProvider, useAuth } from "./lib/auth-context";
 import LoginPage from "./pages/LoginPage";
@@ -51,10 +52,11 @@ function AppContent() {
   const [searchQuery, setSearchQuery] = useState("");
   const [searchResults, setSearchResults] = useState<SearchResult[]>([]);
   const [favorites, setFavorites] = useLocalStorage<Favorite[]>("phrasecraft-favorites", []);
-  const [customPhrases, setCustomPhrases] = useLocalStorage<CustomPhrase[]>(
-    "phrasecraft-custom",
-    [],
-  );
+  const {
+    customPhrases,
+    addCustomPhrase: addCustomPhraseToDb,
+    deleteCustomPhrase: deleteCustomPhraseFromDb,
+  } = useCustomPhrases(user);
 
   const [showAddModal, setShowAddModal] = useState(false);
   const [addForm, setAddForm] = useState({
@@ -242,7 +244,7 @@ function AppContent() {
             {isAlpha ? (
               <button
                 onClick={() => handleOpenDict(word)}
-                className="inline cursor-pointer underline decoration-dotted underline-offset-2 text-[#1D1D1F] hover:text-[#2C3E50] transition-colors"
+                className="inline cursor-pointer underline decoration-dotted underline-offset-2 text-[#1D1D1F] hover:text-[#0071E3] transition-colors"
               >
                 {word}
               </button>
@@ -267,24 +269,21 @@ function AppContent() {
 
     const cat = categoriesData.find((c) => c.id === addForm.category);
     const sub = subcategoriesData.find((s) => s.id === addForm.subcategory);
-    const newPhrase: CustomPhrase = {
-      id: `custom-${Date.now()}`,
+    addCustomPhraseToDb({
       text: addForm.text.trim(),
       context: addForm.context.trim(),
       category_id: addForm.category,
       subcategory_id: addForm.subcategory,
       category_name: cat?.name ?? "",
       subcategory_name: sub?.name ?? "",
-      created_at: new Date().toISOString(),
-    };
-    setCustomPhrases((prev) => [...prev, newPhrase]);
+    });
     setAddForm({ category: "", subcategory: "", text: "", context: "" });
     setAddErrors({});
     setShowAddModal(false);
   };
 
-  const deleteCustomPhrase = (id: string) => {
-    setCustomPhrases((prev) => prev.filter((p) => p.id !== id));
+  const deleteCustomPhrase = async (id: string) => {
+    await deleteCustomPhraseFromDb(id);
     setFavorites((prev) => prev.filter((f) => f.id !== id));
   };
 
@@ -305,7 +304,7 @@ function AppContent() {
   if (isPending) {
     return (
       <div className="min-h-screen bg-[#F5F5F7] flex items-center justify-center">
-        <div className="w-6 h-6 border-2 border-[#E8E8ED] border-t-[#2C3E50] rounded-full animate-spin" />
+        <div className="w-6 h-6 border-2 border-[#E8E8ED] border-t-[#0071E3] rounded-full animate-spin" />
       </div>
     );
   }
@@ -321,19 +320,19 @@ function AppContent() {
   if (loading) {
     return (
       <div className="min-h-screen bg-[#F5F5F7] flex items-center justify-center">
-        <div className="w-6 h-6 border-2 border-[#E8E8ED] border-t-[#2C3E50] rounded-full animate-spin" />
+        <div className="w-6 h-6 border-2 border-[#E8E8ED] border-t-[#0071E3] rounded-full animate-spin" />
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-[#F5F5F7] flex flex-col max-w-md mx-auto relative shadow-2xl">
-      <header className="bg-white/80 backdrop-blur-md sticky top-0 z-30 border-b border-[#E8E8ED] px-5 py-4">
+    <div className="min-h-screen bg-[#F5F5F7] flex flex-col max-w-2xl mx-auto relative">
+      <header className="bg-white sticky top-0 z-30 border-b border-[#E8E8ED] px-5 py-3.5">
         <div className="flex items-center justify-between">
           {view === "admin" ? (
             <button
               onClick={() => setView("categories")}
-              className="flex items-center gap-2 text-[#1D1D1F] hover:text-[#2C3E50] transition-colors"
+              className="flex items-center gap-2 text-[#1D1D1F] hover:text-[#0071E3] transition-colors"
             >
               <ArrowLeft size={20} strokeWidth={2.5} />
               <span className="text-sm font-medium">Back</span>
@@ -341,7 +340,7 @@ function AppContent() {
           ) : selectedSubcategoryId ? (
             <button
               onClick={goBack}
-              className="flex items-center gap-2 text-[#1D1D1F] hover:text-[#2C3E50] transition-colors"
+              className="flex items-center gap-2 text-[#1D1D1F] hover:text-[#0071E3] transition-colors"
             >
               <ArrowLeft size={20} strokeWidth={2.5} />
               <span className="text-sm font-medium">Back</span>
@@ -349,45 +348,37 @@ function AppContent() {
           ) : selectedCategoryId ? (
             <button
               onClick={goBack}
-              className="flex items-center gap-2 text-[#1D1D1F] hover:text-[#2C3E50] transition-colors"
+              className="flex items-center gap-2 text-[#1D1D1F] hover:text-[#0071E3] transition-colors"
             >
               <ArrowLeft size={20} strokeWidth={2.5} />
               <span className="text-sm font-medium">Back</span>
             </button>
           ) : (
             <div className="flex items-center gap-2">
-              <Bookmark size={22} strokeWidth={2} className="text-[#2C3E50]" />
-              <h1 className="text-lg font-semibold text-[#1D1D1F] tracking-tight">PhraseCraft</h1>
+              <Bookmark size={20} strokeWidth={2} className="text-[#0071E3]" />
+              <h1 className="text-lg font-semibold text-[#1D1D1F]">PhraseCraft</h1>
             </div>
           )}
-          <div className="flex items-center gap-3">
-            <span className="text-xs text-[#86868B] font-medium">
-              {view === "admin"
-                ? "Admin"
-                : selectedSubcategoryId
-                  ? selectedSubcategory?.name
-                  : selectedCategoryId
-                    ? selectedCategory?.name
-                    : "Categories"}
-            </span>
-            {user && !selectedSubcategoryId && !selectedCategoryId && view !== "admin" && (
-              <button
-                onClick={signOut}
-                className="p-1.5 rounded-lg hover:bg-[#F5F5F7] text-[#86868B] hover:text-red-500 transition-colors"
-                title="Sign out"
-              >
-                <LogOut size={16} />
-              </button>
+          <div className="flex items-center gap-2">
+            {!selectedSubcategoryId && !selectedCategoryId && view !== "admin" && (
+              <span className="text-xs text-[#9CA3AF] font-medium">Categories</span>
             )}
-            {view === "admin" && (
-              <button
-                onClick={signOut}
-                className="p-1.5 rounded-lg hover:bg-[#F5F5F7] text-[#86868B] hover:text-red-500 transition-colors"
-                title="Sign out"
-              >
-                <LogOut size={16} />
-              </button>
+            {selectedCategoryId && !selectedSubcategoryId && view !== "admin" && (
+              <span className="text-xs text-[#9CA3AF] font-medium">{selectedCategory?.name}</span>
             )}
+            {selectedSubcategoryId && (
+              <span className="text-xs text-[#9CA3AF] font-medium">
+                {selectedSubcategory?.name}
+              </span>
+            )}
+            {view === "admin" && <span className="text-xs text-[#9CA3AF] font-medium">Admin</span>}
+            <button
+              onClick={signOut}
+              className="p-1.5 rounded-lg hover:bg-[#F5F5F7] text-[#9CA3AF] hover:text-red-500 transition-colors"
+              title="Sign out"
+            >
+              <LogOut size={15} />
+            </button>
           </div>
         </div>
       </header>
@@ -420,7 +411,7 @@ function AppContent() {
         ) : view === "categories" ? (
           <>
             <div className="mb-2">
-              <h2 className="text-sm font-semibold text-[#86868B] uppercase tracking-wider">
+              <h2 className="text-[11px] font-semibold text-[#9CA3AF] uppercase tracking-[0.05em]">
                 Pick a category
               </h2>
             </div>
@@ -432,11 +423,11 @@ function AppContent() {
                   <button
                     key={cat.id}
                     onClick={() => setSelectedCategoryId(cat.id)}
-                    className="w-full bg-white rounded-xl border border-[#E8E8ED] p-4 flex items-center justify-between shadow-sm hover:shadow-md hover:border-[#2C3E50]/20 transition-all active:scale-[0.98]"
+                    className="w-full bg-white rounded-xl border border-[#E8E8ED] p-4 flex items-center justify-between shadow-[0_1px_3px_rgba(0,0,0,0.06)] hover:shadow-[0_2px_8px_rgba(0,0,0,0.08)] transition-all active:scale-[0.98]"
                   >
                     <div className="flex items-center gap-3">
                       <div className="w-10 h-10 rounded-lg bg-[#F5F5F7] flex items-center justify-center">
-                        <Icon size={20} className="text-[#2C3E50]" strokeWidth={1.8} />
+                        <Icon size={20} className="text-[#0071E3]" strokeWidth={1.8} />
                       </div>
                       <div className="text-left">
                         <div className="text-sm font-semibold text-[#1D1D1F]">{cat.name}</div>
@@ -477,7 +468,7 @@ function AppContent() {
       {view === "categories" && !showAddModal && (
         <button
           onClick={() => setShowAddModal(true)}
-          className="absolute bottom-20 right-4 w-12 h-12 bg-[#2C3E50] rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105 transition-all active:scale-95 z-40"
+          className="absolute bottom-20 right-4 w-12 h-12 bg-[#0071E3] rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105 transition-all active:scale-95 z-40"
         >
           <Plus size={22} className="text-white" strokeWidth={2.5} />
         </button>
@@ -564,8 +555,8 @@ function NavBtn({
   return (
     <button
       onClick={onClick}
-      className={`flex flex-col items-center gap-1 px-4 py-1.5 rounded-xl transition-all ${
-        active ? "text-[#2C3E50]" : "text-[#86868B] hover:text-[#1D1D1F]"
+      className={`flex flex-col items-center gap-1 px-5 py-2 rounded-xl transition-all ${
+        active ? "bg-[#0071E3]/10 text-[#0071E3]" : "text-[#86868B] hover:text-[#1D1D1F]"
       }`}
     >
       <Icon size={22} strokeWidth={active ? 2.2 : 1.8} />
@@ -588,10 +579,10 @@ function SubcategoryListView({
   return (
     <div className="space-y-3">
       <div className="flex items-center justify-between mb-1">
-        <h2 className="text-sm font-semibold text-[#86868B] uppercase tracking-wider">
+        <h2 className="text-[11px] font-semibold text-[#9CA3AF] uppercase tracking-[0.05em]">
           {categoryName}
         </h2>
-        <span className="text-xs text-[#86868B]">{subcategories.length} subcategories</span>
+        <span className="text-xs text-[#9CA3AF]">{subcategories.length} subcategories</span>
       </div>
       {subcategories.map((sub) => {
         const phraseCount =
@@ -603,7 +594,7 @@ function SubcategoryListView({
           <button
             key={sub.id}
             onClick={() => onSelect(sub.id)}
-            className="w-full bg-white rounded-xl border border-[#E8E8ED] p-4 flex items-center justify-between shadow-sm hover:shadow-md hover:border-[#2C3E50]/20 transition-all active:scale-[0.98]"
+            className="w-full bg-white rounded-xl border border-[#E8E8ED] p-4 flex items-center justify-between shadow-[0_1px_3px_rgba(0,0,0,0.06)] hover:shadow-[0_2px_8px_rgba(0,0,0,0.08)] transition-all active:scale-[0.98]"
           >
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-lg bg-[#F5F5F7] flex items-center justify-center">
@@ -611,7 +602,7 @@ function SubcategoryListView({
               </div>
               <div className="text-left">
                 <div className="text-sm font-semibold text-[#1D1D1F]">{sub.name}</div>
-                <div className="text-xs text-[#86868B]">{phraseCount} phrases</div>
+                <div className="text-xs text-[#9CA3AF]">{phraseCount} phrases</div>
               </div>
             </div>
             <ChevronRight size={18} className="text-[#86868B]" />
@@ -652,13 +643,14 @@ function PhraseListView({
   return (
     <div className="space-y-3">
       <div className="flex items-center justify-between mb-1">
-        <h2 className="text-sm font-semibold text-[#86868B] uppercase tracking-wider">
+        <h2 className="text-[11px] font-semibold text-[#9CA3AF] uppercase tracking-[0.05em]">
           {subcategoryName}
         </h2>
-        <span className="text-xs text-[#86868B]">{phrases.length} phrases</span>
+        <span className="text-xs text-[#9CA3AF]">{phrases.length} phrases</span>
       </div>
       {phrases.map((phrase) => {
-        const isCustom = customPhrases.some((cp) => cp.id === phrase.id);
+        const customPhrase = customPhrases.find((cp) => cp.id === phrase.id);
+        const isCustom = !!customPhrase;
         return (
           <div
             key={phrase.id}
@@ -685,20 +677,25 @@ function PhraseListView({
               <button
                 onClick={() => onSpeak(phrase.text, phrase.id)}
                 className={`p-1.5 rounded-lg hover:bg-[#F5F5F7] transition-colors ${
-                  speakingId === phrase.id ? "text-[#2C3E50]" : "text-[#86868B]"
+                  speakingId === phrase.id ? "text-[#0071E3]" : "text-[#86868B]"
                 }`}
                 title="Read aloud"
               >
                 <Volume2 size={16} />
               </button>
-              {isCustom && (
-                <button
-                  onClick={() => onDeleteCustom(phrase.id)}
-                  className="p-1.5 rounded-lg hover:bg-red-50 text-[#86868B] hover:text-red-500 transition-colors"
-                  title="Delete"
-                >
-                  <Trash2 size={16} />
-                </button>
+              {isCustom && customPhrase && (
+                <>
+                  <span className="text-[10px] font-medium text-[#0071E3] bg-[#0071E3]/10 px-1.5 py-0.5 rounded-full leading-none">
+                    {getInitials(customPhrase.user_email)}
+                  </span>
+                  <button
+                    onClick={() => onDeleteCustom(phrase.id)}
+                    className="p-1.5 rounded-lg hover:bg-red-50 text-[#86868B] hover:text-red-500 transition-colors"
+                    title="Delete"
+                  >
+                    <Trash2 size={16} />
+                  </button>
+                </>
               )}
               <div className="flex-1" />
               <button
@@ -736,10 +733,10 @@ function FavoritesView({
   return (
     <div className="space-y-3">
       <div className="flex items-center justify-between mb-1">
-        <h2 className="text-sm font-semibold text-[#86868B] uppercase tracking-wider">
+        <h2 className="text-[11px] font-semibold text-[#9CA3AF] uppercase tracking-[0.05em]">
           Your Favorites
         </h2>
-        <span className="text-xs text-[#86868B]">{favorites.length} saved</span>
+        <span className="text-xs text-[#9CA3AF]">{favorites.length} saved</span>
       </div>
       {favorites.length === 0 ? (
         <div className="flex flex-col items-center justify-center h-64 text-center">
@@ -770,7 +767,7 @@ function FavoritesView({
               <button
                 onClick={() => onSpeak(fav.text, fav.id)}
                 className={`p-1.5 rounded-lg hover:bg-[#F5F5F7] transition-colors ${
-                  speakingId === fav.id ? "text-[#2C3E50]" : "text-[#86868B]"
+                  speakingId === fav.id ? "text-[#0071E3]" : "text-[#86868B]"
                 }`}
               >
                 <Volume2 size={16} />
@@ -821,7 +818,7 @@ function SearchView({
           placeholder="Search phrases, contexts, or categories..."
           value={query}
           onChange={(e) => onQueryChange(e.target.value)}
-          className="w-full bg-white border border-[#E8E8ED] rounded-xl pl-10 pr-4 py-3 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#2C3E50] focus:ring-1 focus:ring-[#2C3E50] transition-all"
+          className="w-full bg-white border border-[#E8E8ED] rounded-xl pl-10 pr-4 py-3 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#0071E3] focus:ring-1 focus:ring-[#0071E3] transition-all"
         />
       </div>
       {query.trim().length > 0 && query.trim().length < 2 && (
@@ -866,7 +863,7 @@ function SearchView({
                 <button
                   onClick={() => onSpeak(phrase.text, phrase.id)}
                   className={`p-1.5 rounded-lg hover:bg-[#F5F5F7] transition-colors ${
-                    speakingId === phrase.id ? "text-[#2C3E50]" : "text-[#86868B]"
+                    speakingId === phrase.id ? "text-[#0071E3]" : "text-[#86868B]"
                   }`}
                 >
                   <Volume2 size={16} />
@@ -942,7 +939,7 @@ function AddPhraseModal({
                 });
                 onErrorsChange({ ...errors, category: "" });
               }}
-              className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl px-3 py-2.5 text-sm text-[#1D1D1F] focus:outline-none focus:border-[#2C3E50] transition-colors appearance-none"
+              className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl px-3 py-2.5 text-sm text-[#1D1D1F] focus:outline-none focus:border-[#0071E3] transition-colors appearance-none"
             >
               <option value="">Select a category</option>
               {categories.map((c) => (
@@ -962,7 +959,7 @@ function AddPhraseModal({
                 onErrorsChange({ ...errors, subcategory: "" });
               }}
               disabled={!form.category}
-              className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl px-3 py-2.5 text-sm text-[#1D1D1F] focus:outline-none focus:border-[#2C3E50] transition-colors appearance-none disabled:opacity-50"
+              className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl px-3 py-2.5 text-sm text-[#1D1D1F] focus:outline-none focus:border-[#0071E3] transition-colors appearance-none disabled:opacity-50"
             >
               <option value="">Select a subcategory</option>
               {filteredSubs.map((s) => (
@@ -985,7 +982,7 @@ function AddPhraseModal({
               }}
               placeholder="Enter a descriptive phrase..."
               rows={3}
-              className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl px-3 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#2C3E50] transition-colors resize-none"
+              className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl px-3 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#0071E3] transition-colors resize-none"
             />
             {errors.text && <p className="text-xs text-red-500 mt-1">{errors.text}</p>}
           </div>
@@ -999,13 +996,13 @@ function AddPhraseModal({
               }}
               placeholder="When would you use this phrase?"
               rows={2}
-              className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl px-3 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#2C3E50] transition-colors resize-none"
+              className="w-full bg-[#F5F5F7] border border-[#E8E8ED] rounded-xl px-3 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] focus:outline-none focus:border-[#0071E3] transition-colors resize-none"
             />
             {errors.context && <p className="text-xs text-red-500 mt-1">{errors.context}</p>}
           </div>
           <button
             onClick={onSave}
-            className="w-full bg-[#2C3E50] text-white text-sm font-semibold py-3 rounded-xl hover:bg-[#1a252f] active:scale-[0.98] transition-all"
+            className="w-full bg-[#0071E3] text-white text-sm font-semibold py-3 rounded-xl hover:bg-[#0062C4] active:scale-[0.98] transition-all"
           >
             Save Phrase
           </button>
@@ -1045,7 +1042,7 @@ function DictionaryModal({
             <button
               onClick={() => onSpeak(word)}
               className={`p-1 rounded-lg hover:bg-[#F5F5F7] transition-colors ${
-                speaking ? "text-[#2C3E50]" : "text-[#86868B]"
+                speaking ? "text-[#0071E3]" : "text-[#86868B]"
               }`}
             >
               <Volume2 size={18} />
@@ -1060,7 +1057,7 @@ function DictionaryModal({
         </div>
         {loading ? (
           <div className="flex items-center justify-center py-8">
-            <div className="w-5 h-5 border-2 border-[#E8E8ED] border-t-[#2C3E50] rounded-full animate-spin" />
+            <div className="w-5 h-5 border-2 border-[#E8E8ED] border-t-[#0071E3] rounded-full animate-spin" />
           </div>
         ) : result ? (
           <div className="space-y-4">
@@ -1069,7 +1066,7 @@ function DictionaryModal({
             )}
             {result.meanings.map((m, i) => (
               <div key={i}>
-                <p className="text-xs font-semibold text-[#2C3E50] uppercase tracking-wider mb-1">
+                <p className="text-xs font-semibold text-[#0071E3] uppercase tracking-wider mb-1">
                   {m.partOfSpeech}
                 </p>
                 {m.definitions.map((def, j) => (
