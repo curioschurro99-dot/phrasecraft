@@ -2,14 +2,14 @@
 
 ## Stack
 
-| Layer     | Technology                                                |
-| --------- | --------------------------------------------------------- |
-| Framework | React 18                                                  |
-| Build     | Vite 6 + `@vitejs/plugin-react`                           |
-| Styling   | Tailwind CSS 4 via `@import "tailwindcss"`                |
-| Icons     | Lucide React                                              |
-| State     | `localStorage`-backed React state (`src/lib/store.ts`)    |
-| Language  | TypeScript (strict mode)                                  |
+| Layer     | Technology                                             |
+| --------- | ------------------------------------------------------ |
+| Framework | React 18                                               |
+| Build     | Vite 6 + `@vitejs/plugin-react`                        |
+| Styling   | Tailwind CSS 4 via `@import "tailwindcss"`             |
+| Icons     | Lucide React                                           |
+| State     | `localStorage`-backed React state (`src/lib/store.ts`) |
+| Language  | TypeScript (strict mode)                               |
 
 ## Workflow
 
@@ -131,3 +131,12 @@ scripts/auto-commit.ps1 "chore: update dependencies"
   - `src/App.tsx` — main app component
 
 ## Lessons Learned
+
+### 2026-07-10 — Adding Supabase Auth to a static Vite app
+
+- **Auth pattern:** Using `AuthProvider` + `useAuth()` context wrapper (same as Phtracker) works cleanly for gating a static app. Wrap `AppContent` inside `AuthProvider` at the root export.
+- **Email allow-list:** Checking `allowed_emails` table before `supabase.auth.signUp()` is simple but requires the table to be readable by anonymous users (RLS policy `FOR SELECT USING (true)`).
+- **Admin identification:** `VITE_ADMIN_EMAIL` env var is simple but requires a rebuild to change. For a classroom tool this is sufficient.
+- **Build size:** Adding `@supabase/supabase-js` increases the bundle from ~542 KB to ~771 KB. Acceptable for a student tool.
+- **react-refresh warning:** Exporting both a provider component and a hook from `auth-context.tsx` triggers a harmless `react-refresh/only-export-components` warning. Same pattern as Phtracker — safe to ignore.
+- **Prettier + new files:** Always run `npm run format` after creating new files to avoid lint errors on the next build.

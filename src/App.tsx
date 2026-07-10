@@ -12,6 +12,9 @@ import {
   X,
   Grid3X3,
   Bookmark,
+  User,
+  LogOut,
+  BookMarked,
 } from "lucide-react";
 import categoriesData from "./data/categories.json";
 import subcategoriesData from "./data/subcategories.json";
@@ -19,12 +22,16 @@ import phrasesData from "./data/phrases.json";
 import { getIcon } from "./lib/icons";
 import { useLocalStorage, type CustomPhrase, type Favorite } from "./lib/store";
 import { lookupWord, type DictionaryResult } from "./lib/dictionary";
+import { AuthProvider, useAuth } from "./lib/auth-context";
+import LoginPage from "./pages/LoginPage";
+import SignupPage from "./pages/SignupPage";
+import AdminPage from "./pages/AdminPage";
 
 type Category = (typeof categoriesData)[number];
 type Subcategory = (typeof subcategoriesData)[number];
 type Phrase = (typeof phrasesData)[number];
 
-type View = "categories" | "favorites" | "search";
+type View = "categories" | "favorites" | "search" | "admin";
 
 interface SearchResult {
   phrase: Phrase;
@@ -32,7 +39,9 @@ interface SearchResult {
   category_name: string;
 }
 
-export default function App() {
+function AppContent() {
+  const { isPending, user, isAdmin, signOut } = useAuth();
+  const [authForm, setAuthForm] = useState<"login" | "signup">("login");
   const [view, setView] = useState<View>("categories");
   const [selectedCategoryId, setSelectedCategoryId] = useState<string | null>(null);
   const [selectedSubcategoryId, setSelectedSubcategoryId] = useState<string | null>(null);
@@ -293,6 +302,22 @@ export default function App() {
     setSelectedSubcategoryId(null);
   };
 
+  if (isPending) {
+    return (
+      <div className="min-h-screen bg-[#F5F5F7] flex items-center justify-center">
+        <div className="w-6 h-6 border-2 border-[#E8E8ED] border-t-[#2C3E50] rounded-full animate-spin" />
+      </div>
+    );
+  }
+
+  if (!user) {
+    return authForm === "login" ? (
+      <LoginPage onToggleForm={() => setAuthForm("signup")} />
+    ) : (
+      <SignupPage onToggleForm={() => setAuthForm("login")} />
+    );
+  }
+
   if (loading) {
     return (
       <div className="min-h-screen bg-[#F5F5F7] flex items-center justify-center">
@@ -305,7 +330,15 @@ export default function App() {
     <div className="min-h-screen bg-[#F5F5F7] flex flex-col max-w-md mx-auto relative shadow-2xl">
       <header className="bg-white/80 backdrop-blur-md sticky top-0 z-30 border-b border-[#E8E8ED] px-5 py-4">
         <div className="flex items-center justify-between">
-          {selectedSubcategoryId ? (
+          {view === "admin" ? (
+            <button
+              onClick={() => setView("categories")}
+              className="flex items-center gap-2 text-[#1D1D1F] hover:text-[#2C3E50] transition-colors"
+            >
+              <ArrowLeft size={20} strokeWidth={2.5} />
+              <span className="text-sm font-medium">Back</span>
+            </button>
+          ) : selectedSubcategoryId ? (
             <button
               onClick={goBack}
               className="flex items-center gap-2 text-[#1D1D1F] hover:text-[#2C3E50] transition-colors"
@@ -327,18 +360,42 @@ export default function App() {
               <h1 className="text-lg font-semibold text-[#1D1D1F] tracking-tight">PhraseCraft</h1>
             </div>
           )}
-          <span className="text-xs text-[#86868B] font-medium">
-            {selectedSubcategoryId
-              ? selectedSubcategory?.name
-              : selectedCategoryId
-                ? selectedCategory?.name
-                : "Categories"}
-          </span>
+          <div className="flex items-center gap-3">
+            <span className="text-xs text-[#86868B] font-medium">
+              {view === "admin"
+                ? "Admin"
+                : selectedSubcategoryId
+                  ? selectedSubcategory?.name
+                  : selectedCategoryId
+                    ? selectedCategory?.name
+                    : "Categories"}
+            </span>
+            {user && !selectedSubcategoryId && !selectedCategoryId && view !== "admin" && (
+              <button
+                onClick={signOut}
+                className="p-1.5 rounded-lg hover:bg-[#F5F5F7] text-[#86868B] hover:text-red-500 transition-colors"
+                title="Sign out"
+              >
+                <LogOut size={16} />
+              </button>
+            )}
+            {view === "admin" && (
+              <button
+                onClick={signOut}
+                className="p-1.5 rounded-lg hover:bg-[#F5F5F7] text-[#86868B] hover:text-red-500 transition-colors"
+                title="Sign out"
+              >
+                <LogOut size={16} />
+              </button>
+            )}
+          </div>
         </div>
       </header>
 
       <main className="flex-1 overflow-y-auto scrollbar-hide pb-24 px-4 pt-4">
-        {view === "categories" && selectedSubcategoryId ? (
+        {view === "admin" ? (
+          <AdminPage onBack={() => setView("categories")} />
+        ) : view === "categories" && selectedSubcategoryId ? (
           <PhraseListView
             phrases={phrasesForSubcategory}
             customPhrases={customPhrasesForSubcategory}
@@ -446,6 +503,14 @@ export default function App() {
             icon={Search}
             label="Search"
           />
+          {isAdmin && (
+            <NavBtn
+              active={view === "admin"}
+              onClick={() => navigateTo("admin")}
+              icon={User}
+              label="Students"
+            />
+          )}
         </div>
       </nav>
 
@@ -1036,5 +1101,13 @@ function DictionaryModal({
         )}
       </div>
     </div>
+  );
+}
+
+export default function App() {
+  return (
+    <AuthProvider>
+      <AppContent />
+    </AuthProvider>
   );
 }
