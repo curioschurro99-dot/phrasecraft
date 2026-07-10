@@ -244,7 +244,7 @@ function AppContent() {
             {isAlpha ? (
               <button
                 onClick={() => handleOpenDict(word)}
-                className="inline cursor-pointer underline decoration-dotted underline-offset-2 text-[#1D1D1F] hover:text-[#0071E3] transition-colors"
+                className="inline cursor-pointer text-[#1D1D1F] hover:text-[#0071E3] transition-colors"
               >
                 {word}
               </button>
