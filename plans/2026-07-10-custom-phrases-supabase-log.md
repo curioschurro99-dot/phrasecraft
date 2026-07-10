@@ -4,16 +4,16 @@
 
 ### Modified files
 
-| File | Changes |
-|------|---------|
-| `supabase-setup.sql` | Added `custom_phrases` table with RLS policies (SELECT/INSERT/DELETE scoped to `user_id = auth.uid()`) |
-| `src/App.tsx` | Replaced `useLocalStorage` for custom phrases with `useCustomPhrases` hook; added initials badge display in `PhraseListView` |
-| `src/lib/store.ts` | Removed `CustomPhrase` interface (moved to `custom-phrases.ts`) |
+| File                 | Changes                                                                                                                      |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `supabase-setup.sql` | Added `custom_phrases` table with RLS policies (SELECT/INSERT/DELETE scoped to `user_id = auth.uid()`)                       |
+| `src/App.tsx`        | Replaced `useLocalStorage` for custom phrases with `useCustomPhrases` hook; added initials badge display in `PhraseListView` |
+| `src/lib/store.ts`   | Removed `CustomPhrase` interface (moved to `custom-phrases.ts`)                                                              |
 
 ### New files
 
-| File | Description |
-|------|-------------|
+| File                        | Description                                                          |
+| --------------------------- | -------------------------------------------------------------------- |
 | `src/lib/custom-phrases.ts` | `useCustomPhrases` hook + `getInitials` helper + `CustomPhrase` type |
 
 ## Bugs encountered

@@ -2,14 +2,14 @@
 
 ## Stack
 
-| Layer     | Technology                                             |
-| --------- | ------------------------------------------------------ |
-| Framework | React 18                                               |
-| Build     | Vite 6 + `@vitejs/plugin-react`                        |
-| Styling   | Tailwind CSS 4 via `@import "tailwindcss"`             |
-| Icons     | Lucide React                                           |
+| Layer     | Technology                                                           |
+| --------- | -------------------------------------------------------------------- |
+| Framework | React 18                                                             |
+| Build     | Vite 6 + `@vitejs/plugin-react`                                      |
+| Styling   | Tailwind CSS 4 via `@import "tailwindcss"`                           |
+| Icons     | Lucide React                                                         |
 | State     | `localStorage`-backed (favorites) + Supabase-backed (custom phrases) |
-| Language  | TypeScript (strict mode)                               |
+| Language  | TypeScript (strict mode)                                             |
 
 ## Workflow
 

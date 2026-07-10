@@ -468,7 +468,7 @@ function AppContent() {
       {view === "categories" && !showAddModal && (
         <button
           onClick={() => setShowAddModal(true)}
-          className="absolute bottom-20 right-4 w-12 h-12 bg-[#0071E3] rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105 transition-all active:scale-95 z-40"
+          className="absolute bottom-20 right-4 w-12 h-12 bg-[#3A3A3C] rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105 transition-all active:scale-95 z-40"
         >
           <Plus size={22} className="text-white" strokeWidth={2.5} />
         </button>
@@ -1002,7 +1002,7 @@ function AddPhraseModal({
           </div>
           <button
             onClick={onSave}
-            className="w-full bg-[#0071E3] text-white text-sm font-semibold py-3 rounded-xl hover:bg-[#0062C4] active:scale-[0.98] transition-all"
+            className="w-full bg-[#3A3A3C] text-white text-sm font-semibold py-3 rounded-xl hover:bg-[#2C2C2E] active:scale-[0.98] transition-all"
           >
             Save Phrase
           </button>

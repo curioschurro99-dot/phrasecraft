@@ -88,7 +88,7 @@ export default function LoginPage({ onToggleForm }: { onToggleForm: () => void }
             <button
               type="submit"
               disabled={loading}
-              className="w-full bg-[#0071E3] text-white text-sm font-semibold py-2.5 rounded-xl hover:bg-[#0062C4] active:scale-[0.98] transition-all disabled:opacity-50"
+              className="w-full bg-[#3A3A3C] text-white text-sm font-semibold py-2.5 rounded-xl hover:bg-[#2C2C2E] active:scale-[0.98] transition-all disabled:opacity-50"
             >
               {loading ? "Signing in..." : "Sign in"}
             </button>

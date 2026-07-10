@@ -105,7 +105,7 @@ export default function AdminPage({ onBack }: { onBack: () => void }) {
         </div>
         <button
           onClick={handleAdd}
-          className="w-10 h-10 bg-[#0071E3] rounded-xl flex items-center justify-center hover:bg-[#0062C4] transition-colors active:scale-95 shrink-0"
+          className="w-10 h-10 bg-[#3A3A3C] rounded-xl flex items-center justify-center hover:bg-[#2C2C2E] transition-colors active:scale-95 shrink-0"
         >
           <Plus size={18} className="text-white" />
         </button>
