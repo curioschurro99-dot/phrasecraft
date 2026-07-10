@@ -372,6 +372,16 @@ function AppContent() {
               </span>
             )}
             {view === "admin" && <span className="text-xs text-[#9CA3AF] font-medium">Admin</span>}
+            <span className="flex items-center gap-1.5 text-xs text-[#9CA3AF]">
+              <span className="w-5 h-5 rounded-full bg-[#E8E8ED] flex items-center justify-center text-[10px] font-medium text-[#86868B]">
+                {user?.email ? getInitials(user.email) : ""}
+              </span>
+              Hi,{" "}
+              {user?.email
+                ? user.email.split("@")[0].split(/[._-]/)[0].charAt(0).toUpperCase() +
+                  user.email.split("@")[0].split(/[._-]/)[0].slice(1)
+                : ""}
+            </span>
             <button
               onClick={signOut}
               className="p-1.5 rounded-lg hover:bg-[#F5F5F7] text-[#9CA3AF] hover:text-red-500 transition-colors"
