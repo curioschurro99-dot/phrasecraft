@@ -132,6 +132,13 @@ scripts/auto-commit.ps1 "chore: update dependencies"
 
 ## Lessons Learned
 
+### 2026-07-10 — Unicode corruption + visual polish
+
+- **Unicode corruption in JSON data:** Em dashes (`—`) and accented chars (`é`) get corrupted to U+FFFD (`�`) when data passes through ASCII-only pipelines (e.g. copy-paste between tools). Fix via byte-level replacement: `0xEF 0xBF 0xBD` → `0xE2 0x80 0x94` for em dashes. Prefer keeping all source data files in UTF-8 from the start.
+- **Dictionary word underlines:** The dotted underline on every word for the dictionary feature looks messy on mobile. Removing the visual indicator while keeping clickable behaviour is the right tradeoff for a classroom tool.
+- **Primary button colour:** Teachers prefer neutral dark grey (`#3A3A3C`) over blue for primary action buttons — less distracting for students.
+- **Welcome badge placement:** A user greeting with initials is best placed in the main content area (above the first section) rather than in the header — keeps the header minimal and avoids layout crowding.
+
 ### 2026-07-10 — Supabase-backed custom phrases + Tailwind v4 fix
 
 - **Supabase-backed state pattern:** For state that needs to sync across devices (custom phrases), use a custom hook (`useCustomPhrases`) that reads/writes Supabase directly. Keep `useLocalStorage` for truly device-local state (favorites).
